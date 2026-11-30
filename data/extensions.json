@@ -8,7 +8,7 @@
       "repo_url": "https://github.com/kepano/flexoki",
       "owner": "kepano",
       "repo": "flexoki",
-      "stars": 3875,
+      "stars": 3879,
       "category": "Theme",
       "dedicated": true,
       "license": "MIT",
@@ -40,13 +40,13 @@
       "repo_url": "https://github.com/clice-io/clice",
       "owner": "clice-io",
       "repo": "clice",
-      "stars": 2028,
+      "stars": 2031,
       "category": "Language",
       "dedicated": true,
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2024-07-25T04:42:24Z",
-      "pushed_at": "2026-11-29T10:24:22Z"
+      "pushed_at": "2026-11-30T07:46:55Z"
     },
     {
       "id": "civet",
@@ -72,13 +72,13 @@
       "repo_url": "https://github.com/ivov/lisette",
       "owner": "ivov",
       "repo": "lisette",
-      "stars": 1628,
+      "stars": 1630,
       "category": "Language",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-03-21T14:02:38Z",
-      "pushed_at": "2026-11-29T14:50:41Z"
+      "pushed_at": "2026-11-30T17:56:34Z"
     },
     {
       "id": "bugstalker-dap",
@@ -97,6 +97,22 @@
       "pushed_at": "2026-11-27T15:36:09Z"
     },
     {
+      "id": "sqruff",
+      "name": "Sqruff",
+      "description": "Fast SQL formatter/linter",
+      "version": "0.2.0",
+      "repo_url": "https://github.com/quarylabs/sqruff",
+      "owner": "quarylabs",
+      "repo": "sqruff",
+      "stars": 1428,
+      "category": "Tool",
+      "dedicated": true,
+      "license": "Apache-2.0",
+      "maintained": true,
+      "created_at": "2023-02-13T19:36:25Z",
+      "pushed_at": "2026-11-30T06:59:40Z"
+    },
+    {
       "id": "tombi",
       "name": "Tombi",
       "description": "TOML Formatter / Linter / Language Server",
@@ -104,7 +120,7 @@
       "repo_url": "https://github.com/tombi-toml/tombi",
       "owner": "tombi-toml",
       "repo": "tombi",
-      "stars": 1229,
+      "stars": 1231,
       "category": "Tool",
       "dedicated": true,
       "license": "MIT",
@@ -126,7 +142,7 @@
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2022-12-08T09:01:16Z",
-      "pushed_at": "2026-11-28T00:24:13Z"
+      "pushed_at": "2026-11-30T11:01:36Z"
     },
     {
       "id": "catppuccin",
@@ -136,7 +152,7 @@
       "repo_url": "https://github.com/catppuccin/zed",
       "owner": "catppuccin",
       "repo": "zed",
-      "stars": 934,
+      "stars": 933,
       "category": "Theme",
       "dedicated": true,
       "license": "MIT",
@@ -152,7 +168,7 @@
       "repo_url": "https://github.com/rust-glancer/rust-glancer",
       "owner": "rust-glancer",
       "repo": "rust-glancer",
-      "stars": 836,
+      "stars": 838,
       "category": "Other",
       "dedicated": true,
       "license": "Apache-2.0",
@@ -168,7 +184,7 @@
       "repo_url": "https://github.com/LalitMaganti/syntaqlite",
       "owner": "LalitMaganti",
       "repo": "syntaqlite",
-      "stars": 829,
+      "stars": 830,
       "category": "Other",
       "dedicated": true,
       "license": "Apache-2.0",
@@ -190,7 +206,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-04-04T13:44:39Z",
-      "pushed_at": "2026-11-23T14:46:02Z"
+      "pushed_at": "2026-11-30T04:02:41Z"
     },
     {
       "id": "agnix",
@@ -200,13 +216,13 @@
       "repo_url": "https://github.com/avifenesh/agnix",
       "owner": "avifenesh",
       "repo": "agnix",
-      "stars": 501,
+      "stars": 502,
       "category": "Tool",
       "dedicated": true,
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2026-01-30T23:54:10Z",
-      "pushed_at": "2026-11-29T10:08:27Z"
+      "pushed_at": "2026-11-30T10:25:46Z"
     },
     {
       "id": "discord-presence",
@@ -216,7 +232,7 @@
       "repo_url": "https://github.com/xhyrom/zed-discord-presence",
       "owner": "xhyrom",
       "repo": "zed-discord-presence",
-      "stars": 482,
+      "stars": 483,
       "category": "Language",
       "dedicated": true,
       "license": "GPL-3.0",
@@ -286,7 +302,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2023-08-04T19:08:33Z",
-      "pushed_at": "2026-11-29T10:56:30Z"
+      "pushed_at": "2026-11-30T18:36:08Z"
     },
     {
       "id": "catppuccin-icons",
@@ -296,7 +312,7 @@
       "repo_url": "https://github.com/catppuccin/zed-icons",
       "owner": "catppuccin",
       "repo": "zed-icons",
-      "stars": 312,
+      "stars": 311,
       "category": "Theme",
       "dedicated": true,
       "license": "MIT",
@@ -328,13 +344,13 @@
       "repo_url": "https://github.com/jolars/panache",
       "owner": "jolars",
       "repo": "panache",
-      "stars": 251,
+      "stars": 252,
       "category": "Tool",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
       "created_at": "2025-09-03T09:23:26Z",
-      "pushed_at": "2026-11-29T10:39:07Z"
+      "pushed_at": "2026-11-30T15:59:02Z"
     },
     {
       "id": "java",
@@ -366,7 +382,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-08-27T10:31:46Z",
-      "pushed_at": "2026-11-27T17:03:12Z"
+      "pushed_at": "2026-11-30T17:04:02Z"
     },
     {
       "id": "gdscript",
@@ -385,6 +401,22 @@
       "pushed_at": "2026-09-10T12:07:53Z"
     },
     {
+      "id": "tsrx",
+      "name": "Tsrx",
+      "description": "TSRX language, compilers, tooling, and editor integrations",
+      "version": "0.1.7",
+      "repo_url": "https://github.com/tsrx-org/tsrx",
+      "owner": "tsrx-org",
+      "repo": "tsrx",
+      "stars": 217,
+      "category": "Other",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2026-08-24T19:37:39Z",
+      "pushed_at": "2026-11-30T18:33:43Z"
+    },
+    {
       "id": "vue",
       "name": "Vue",
       "description": "Vue support",
@@ -399,22 +431,6 @@
       "maintained": true,
       "created_at": "2024-10-18T17:46:53Z",
       "pushed_at": "2026-10-16T21:56:57Z"
-    },
-    {
-      "id": "tsrx",
-      "name": "Tsrx",
-      "description": "TSRX language, compilers, tooling, and editor integrations",
-      "version": "0.1.7",
-      "repo_url": "https://github.com/tsrx-org/tsrx",
-      "owner": "tsrx-org",
-      "repo": "tsrx",
-      "stars": 214,
-      "category": "Other",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2026-08-24T19:37:39Z",
-      "pushed_at": "2026-11-28T14:00:41Z"
     },
     {
       "id": "typst",
@@ -468,7 +484,7 @@
       "id": "fun-lang",
       "name": "Fun Lang",
       "description": "Fun is a statically-typed language that transpiles to C, combining safety and performance with C's efficiency.",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "repo_url": "https://github.com/omdxp/fun",
       "owner": "omdxp",
       "repo": "fun",
@@ -520,7 +536,7 @@
       "repo_url": "https://github.com/zed-extensions/csharp",
       "owner": "zed-extensions",
       "repo": "csharp",
-      "stars": 190,
+      "stars": 192,
       "category": "Language",
       "dedicated": true,
       "license": "Apache-2.0",
@@ -781,22 +797,6 @@
       "maintained": true,
       "created_at": "2024-03-20T20:54:46Z",
       "pushed_at": "2026-06-07T22:08:14Z"
-    },
-    {
-      "id": "warm-burnout-theme",
-      "name": "Warm Burnout Theme",
-      "description": "Mostly warm, WCAG-audited color theme suite with one cool type accent. For developers who are already burned out but still have deadlines.",
-      "version": "1.4.2",
-      "repo_url": "https://github.com/felipefdl/warm-burnout",
-      "owner": "felipefdl",
-      "repo": "warm-burnout",
-      "stars": 128,
-      "category": "Theme",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2026-03-13T20:17:28Z",
-      "pushed_at": "2026-09-25T03:03:08Z"
     }
   ],
   "Trending": [
@@ -808,14 +808,14 @@
       "repo_url": "https://github.com/slint-ui/slint",
       "owner": "slint-ui",
       "repo": "slint",
-      "stars": 24768,
+      "stars": 24778,
       "category": "Language",
       "dedicated": false,
       "license": "NOASSERTION",
       "maintained": true,
       "created_at": "2020-05-04T08:53:03Z",
-      "pushed_at": "2026-11-29T15:21:52Z",
-      "growth": 77
+      "pushed_at": "2026-11-30T18:05:35Z",
+      "growth": 68
     },
     {
       "id": "clice",
@@ -825,31 +825,14 @@
       "repo_url": "https://github.com/clice-io/clice",
       "owner": "clice-io",
       "repo": "clice",
-      "stars": 2028,
+      "stars": 2031,
       "category": "Language",
       "dedicated": true,
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2024-07-25T04:42:24Z",
-      "pushed_at": "2026-11-29T10:24:22Z",
-      "growth": 73
-    },
-    {
-      "id": "rust-glancer",
-      "name": "Rust Glancer",
-      "description": "Lightweight Rust LSP optimized for low memory usage",
-      "version": "0.4.0",
-      "repo_url": "https://github.com/rust-glancer/rust-glancer",
-      "owner": "rust-glancer",
-      "repo": "rust-glancer",
-      "stars": 836,
-      "category": "Other",
-      "dedicated": true,
-      "license": "Apache-2.0",
-      "maintained": true,
-      "created_at": "2026-04-29T04:59:07Z",
-      "pushed_at": "2026-11-29T02:42:33Z",
-      "growth": 47
+      "pushed_at": "2026-11-30T07:46:55Z",
+      "growth": 58
     },
     {
       "id": "fallow",
@@ -859,14 +842,31 @@
       "repo_url": "https://github.com/fallow-rs/fallow",
       "owner": "fallow-rs",
       "repo": "fallow",
-      "stars": 5429,
+      "stars": 5438,
       "category": "Tool",
       "dedicated": false,
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-03-17T08:40:57Z",
-      "pushed_at": "2026-11-29T15:02:26Z",
-      "growth": 33
+      "pushed_at": "2026-11-30T18:31:24Z",
+      "growth": 38
+    },
+    {
+      "id": "rust-glancer",
+      "name": "Rust Glancer",
+      "description": "Lightweight Rust LSP optimized for low memory usage",
+      "version": "0.4.0",
+      "repo_url": "https://github.com/rust-glancer/rust-glancer",
+      "owner": "rust-glancer",
+      "repo": "rust-glancer",
+      "stars": 838,
+      "category": "Other",
+      "dedicated": true,
+      "license": "Apache-2.0",
+      "maintained": true,
+      "created_at": "2026-04-29T04:59:07Z",
+      "pushed_at": "2026-11-29T02:42:33Z",
+      "growth": 34
     },
     {
       "id": "civet",
@@ -893,14 +893,14 @@
       "repo_url": "https://github.com/kepano/flexoki",
       "owner": "kepano",
       "repo": "flexoki",
-      "stars": 3875,
+      "stars": 3879,
       "category": "Theme",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
       "created_at": "2023-10-07T22:21:40Z",
       "pushed_at": "2026-03-07T20:27:36Z",
-      "growth": 15
+      "growth": 16
     },
     {
       "id": "tsrx",
@@ -910,14 +910,14 @@
       "repo_url": "https://github.com/tsrx-org/tsrx",
       "owner": "tsrx-org",
       "repo": "tsrx",
-      "stars": 214,
+      "stars": 217,
       "category": "Other",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-08-24T19:37:39Z",
-      "pushed_at": "2026-11-28T14:00:41Z",
-      "growth": 11
+      "pushed_at": "2026-11-30T18:33:43Z",
+      "growth": 14
     },
     {
       "id": "tombi",
@@ -927,14 +927,14 @@
       "repo_url": "https://github.com/tombi-toml/tombi",
       "owner": "tombi-toml",
       "repo": "tombi",
-      "stars": 1229,
+      "stars": 1231,
       "category": "Tool",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-10-08T16:28:51Z",
       "pushed_at": "2026-11-17T13:33:28Z",
-      "growth": 9
+      "growth": 11
     },
     {
       "id": "agnix",
@@ -944,14 +944,14 @@
       "repo_url": "https://github.com/avifenesh/agnix",
       "owner": "avifenesh",
       "repo": "agnix",
-      "stars": 501,
+      "stars": 502,
       "category": "Tool",
       "dedicated": true,
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2026-01-30T23:54:10Z",
-      "pushed_at": "2026-11-29T10:08:27Z",
-      "growth": 7
+      "pushed_at": "2026-11-30T10:25:46Z",
+      "growth": 8
     },
     {
       "id": "lisette",
@@ -961,14 +961,99 @@
       "repo_url": "https://github.com/ivov/lisette",
       "owner": "ivov",
       "repo": "lisette",
-      "stars": 1628,
+      "stars": 1630,
       "category": "Language",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-03-21T14:02:38Z",
-      "pushed_at": "2026-11-29T14:50:41Z",
-      "growth": 6
+      "pushed_at": "2026-11-30T17:56:34Z",
+      "growth": 7
+    },
+    {
+      "id": "badness-language-server",
+      "name": "Badness Language Server",
+      "description": "LaTeX language server, formatter, and linter",
+      "version": "0.1.0",
+      "repo_url": "https://github.com/jolars/badness",
+      "owner": "jolars",
+      "repo": "badness",
+      "stars": 118,
+      "category": "Other",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2026-06-07T21:25:46Z",
+      "pushed_at": "2026-11-30T15:43:42Z",
+      "growth": 4
+    },
+    {
+      "id": "discord-presence",
+      "name": "Discord Presence",
+      "description": "extension for zed that adds support for discord rich presence using lsp",
+      "version": "0.2.4",
+      "repo_url": "https://github.com/xhyrom/zed-discord-presence",
+      "owner": "xhyrom",
+      "repo": "zed-discord-presence",
+      "stars": 483,
+      "category": "Language",
+      "dedicated": true,
+      "license": "GPL-3.0",
+      "maintained": true,
+      "created_at": "2024-07-18T22:06:38Z",
+      "pushed_at": "2026-08-12T20:39:34Z",
+      "growth": 4
+    },
+    {
+      "id": "panache-language-server",
+      "name": "Panache Language Server",
+      "description": "Language server, formatter, and linter for Quarto and other Markdown flavors",
+      "version": "2.36.1",
+      "repo_url": "https://github.com/jolars/panache",
+      "owner": "jolars",
+      "repo": "panache",
+      "stars": 252,
+      "category": "Tool",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2025-09-03T09:23:26Z",
+      "pushed_at": "2026-11-30T15:59:02Z",
+      "growth": 4
+    },
+    {
+      "id": "catppuccin",
+      "name": "Catppuccin",
+      "description": "🦀 Soothing pastel theme for Zed",
+      "version": "0.2.27",
+      "repo_url": "https://github.com/catppuccin/zed",
+      "owner": "catppuccin",
+      "repo": "zed",
+      "stars": 933,
+      "category": "Theme",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2024-02-03T02:54:47Z",
+      "pushed_at": "2026-09-18T17:47:25Z",
+      "growth": 3
+    },
+    {
+      "id": "csharp",
+      "name": "C#",
+      "description": "C# support",
+      "version": "1.3.0",
+      "repo_url": "https://github.com/zed-extensions/csharp",
+      "owner": "zed-extensions",
+      "repo": "csharp",
+      "stars": 192,
+      "category": "Language",
+      "dedicated": true,
+      "license": "Apache-2.0",
+      "maintained": true,
+      "created_at": "2025-03-05T22:06:00Z",
+      "pushed_at": "2026-11-23T14:24:23Z",
+      "growth": 3
     },
     {
       "id": "nvim-nightfox",
@@ -985,108 +1070,6 @@
       "maintained": true,
       "created_at": "2024-05-02T20:49:30Z",
       "pushed_at": "2026-11-08T13:15:34Z",
-      "growth": 6
-    },
-    {
-      "id": "catppuccin",
-      "name": "Catppuccin",
-      "description": "🦀 Soothing pastel theme for Zed",
-      "version": "0.2.27",
-      "repo_url": "https://github.com/catppuccin/zed",
-      "owner": "catppuccin",
-      "repo": "zed",
-      "stars": 934,
-      "category": "Theme",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2024-02-03T02:54:47Z",
-      "pushed_at": "2026-09-18T17:47:25Z",
-      "growth": 5
-    },
-    {
-      "id": "badness-language-server",
-      "name": "Badness Language Server",
-      "description": "LaTeX language server, formatter, and linter",
-      "version": "0.1.0",
-      "repo_url": "https://github.com/jolars/badness",
-      "owner": "jolars",
-      "repo": "badness",
-      "stars": 118,
-      "category": "Other",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2026-06-07T21:25:46Z",
-      "pushed_at": "2026-11-29T14:53:32Z",
-      "growth": 4
-    },
-    {
-      "id": "csskit-lsp",
-      "name": "Csskit Lsp",
-      "description": "Refreshing CSS",
-      "version": "0.0.1",
-      "repo_url": "https://github.com/csskit/csskit",
-      "owner": "csskit",
-      "repo": "csskit",
-      "stars": 343,
-      "category": "Tool",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2023-08-04T19:08:33Z",
-      "pushed_at": "2026-11-29T10:56:30Z",
-      "growth": 4
-    },
-    {
-      "id": "csharp",
-      "name": "C#",
-      "description": "C# support",
-      "version": "1.3.0",
-      "repo_url": "https://github.com/zed-extensions/csharp",
-      "owner": "zed-extensions",
-      "repo": "csharp",
-      "stars": 190,
-      "category": "Language",
-      "dedicated": true,
-      "license": "Apache-2.0",
-      "maintained": true,
-      "created_at": "2025-03-05T22:06:00Z",
-      "pushed_at": "2026-11-23T14:24:23Z",
-      "growth": 3
-    },
-    {
-      "id": "discord-presence",
-      "name": "Discord Presence",
-      "description": "extension for zed that adds support for discord rich presence using lsp",
-      "version": "0.2.4",
-      "repo_url": "https://github.com/xhyrom/zed-discord-presence",
-      "owner": "xhyrom",
-      "repo": "zed-discord-presence",
-      "stars": 482,
-      "category": "Language",
-      "dedicated": true,
-      "license": "GPL-3.0",
-      "maintained": true,
-      "created_at": "2024-07-18T22:06:38Z",
-      "pushed_at": "2026-08-12T20:39:34Z",
-      "growth": 3
-    },
-    {
-      "id": "panache-language-server",
-      "name": "Panache Language Server",
-      "description": "Language server, formatter, and linter for Quarto and other Markdown flavors",
-      "version": "2.36.1",
-      "repo_url": "https://github.com/jolars/panache",
-      "owner": "jolars",
-      "repo": "panache",
-      "stars": 251,
-      "category": "Tool",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2025-09-03T09:23:26Z",
-      "pushed_at": "2026-11-29T10:39:07Z",
       "growth": 3
     },
     {
@@ -1103,45 +1086,94 @@
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2022-12-08T09:01:16Z",
-      "pushed_at": "2026-11-28T00:24:13Z",
+      "pushed_at": "2026-11-30T11:01:36Z",
       "growth": 3
     },
     {
-      "id": "catppuccin-icons",
-      "name": "Catppuccin Icons",
-      "description": "🦊 Soothing pastel icons for Zed",
-      "version": "1.24.0",
-      "repo_url": "https://github.com/catppuccin/zed-icons",
-      "owner": "catppuccin",
-      "repo": "zed-icons",
-      "stars": 312,
-      "category": "Theme",
+      "id": "csskit-lsp",
+      "name": "Csskit Lsp",
+      "description": "Refreshing CSS",
+      "version": "0.0.1",
+      "repo_url": "https://github.com/csskit/csskit",
+      "owner": "csskit",
+      "repo": "csskit",
+      "stars": 343,
+      "category": "Tool",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
-      "created_at": "2025-01-31T04:34:39Z",
-      "pushed_at": "2026-09-18T19:32:44Z",
+      "created_at": "2023-08-04T19:08:33Z",
+      "pushed_at": "2026-11-30T18:36:08Z",
       "growth": 2
     },
     {
-      "id": "github-theme",
-      "name": "Github Theme",
-      "description": "GitHub's Zed themes ",
-      "version": "0.1.9",
-      "repo_url": "https://github.com/PyaeSoneAungRgn/github-zed-theme",
-      "owner": "PyaeSoneAungRgn",
-      "repo": "github-zed-theme",
-      "stars": 103,
-      "category": "Theme",
+      "id": "mcp-server-exa-search",
+      "name": "Exa MCP Server",
+      "description": "Zed extension for Exa's MCP server",
+      "version": "0.2.0",
+      "repo_url": "https://github.com/exa-labs/zed-exa-mcp-extension",
+      "owner": "exa-labs",
+      "repo": "zed-exa-mcp-extension",
+      "stars": 29,
+      "category": "Tool",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
-      "created_at": "2024-02-01T18:26:45Z",
-      "pushed_at": "2026-11-19T14:01:58Z",
+      "created_at": "2025-04-13T21:35:10Z",
+      "pushed_at": "2026-09-21T20:33:11Z",
+      "growth": 2
+    },
+    {
+      "id": "path-server-lsp",
+      "name": "Path Server Lsp",
+      "description": "A fast and lightweight language server for path completion, highlight and navigation.",
+      "version": "1.4.4",
+      "repo_url": "https://github.com/kunlinglio/path-server",
+      "owner": "kunlinglio",
+      "repo": "path-server",
+      "stars": 11,
+      "category": "Other",
+      "dedicated": true,
+      "license": "Apache-2.0",
+      "maintained": true,
+      "created_at": "2026-03-01T11:11:22Z",
+      "pushed_at": "2026-11-14T10:00:36Z",
       "growth": 2
     }
   ],
   "RecentlyAdded": [
+    {
+      "id": "super-lang",
+      "name": "Super",
+      "description": "Zed extension for Super .super files: syntax highlighting, errors, completion and formatting.",
+      "version": "0.1.0",
+      "repo_url": "https://github.com/super-ts/super-extension-zed",
+      "owner": "super-ts",
+      "repo": "super-extension-zed",
+      "stars": 0,
+      "category": "Language",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2026-11-26T21:06:21Z",
+      "pushed_at": "2026-11-27T00:06:42Z"
+    },
+    {
+      "id": "clearsight-theme",
+      "name": "Clearsight Theme",
+      "description": "Accessible VS Code theme: WCAG AA contrast on every color, colorblind-safe. Dark, Soft and Light.",
+      "version": "0.1.0",
+      "repo_url": "https://github.com/tms-outsource/clearsight-vscode",
+      "owner": "tms-outsource",
+      "repo": "clearsight-vscode",
+      "stars": 1,
+      "category": "Other",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2026-11-23T15:29:43Z",
+      "pushed_at": "2026-11-26T13:02:15Z"
+    },
     {
       "id": "yay-sayer-theme",
       "name": "Yay Sayer",
@@ -1162,7 +1194,7 @@
       "id": "max-theme",
       "name": "Max Theme",
       "description": "A dark theme for Zed with syntax highlighting based on One Dark.",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "repo_url": "https://github.com/nricardoba/zed-max-theme",
       "owner": "nricardoba",
       "repo": "zed-max-theme",
@@ -1172,7 +1204,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-11-10T14:19:59Z",
-      "pushed_at": "2026-11-25T22:24:25Z"
+      "pushed_at": "2026-11-30T18:37:46Z"
     },
     {
       "id": "ember-tide-theme",
@@ -1338,7 +1370,7 @@
       "id": "heritage-theme",
       "name": "Heritage Themes",
       "description": "Colour themes drawn from the colour traditions of different cultures.",
-      "version": "1.3.2",
+      "version": "1.25.0",
       "repo_url": "https://github.com/heritage-themes/heritage-themes-zed",
       "owner": "heritage-themes",
       "repo": "heritage-themes-zed",
@@ -1580,45 +1612,13 @@
       "repo_url": "https://github.com/pypilot-dev/pypilot",
       "owner": "pypilot-dev",
       "repo": "pypilot",
-      "stars": 4,
+      "stars": 5,
       "category": "Other",
       "dedicated": true,
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2026-07-24T18:06:26Z",
       "pushed_at": "2026-11-23T05:39:58Z"
-    },
-    {
-      "id": "verdandi-theme",
-      "name": "Verdandi Theme",
-      "description": "A monochrome theme for Zed. Ported from the VS Code Verdandi theme by be5invis.",
-      "version": "1.0.0",
-      "repo_url": "https://github.com/emeraldsanto/zed-theme-verdandi",
-      "owner": "emeraldsanto",
-      "repo": "zed-theme-verdandi",
-      "stars": 1,
-      "category": "Theme",
-      "dedicated": true,
-      "license": "NOASSERTION",
-      "maintained": true,
-      "created_at": "2026-05-03T16:12:11Z",
-      "pushed_at": "2026-10-27T14:56:30Z"
-    },
-    {
-      "id": "astryx-theme",
-      "name": "Astryx",
-      "description": "Theme for all the people who code in deep dark spaces",
-      "version": "0.1.0",
-      "repo_url": "https://github.com/BrankoSlavkov/astryx",
-      "owner": "BrankoSlavkov",
-      "repo": "astryx",
-      "stars": 0,
-      "category": "Theme",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2026-04-12T13:16:09Z",
-      "pushed_at": "2026-11-24T10:53:26Z"
     }
   ],
   "Themes": [
@@ -1630,7 +1630,7 @@
       "repo_url": "https://github.com/kepano/flexoki",
       "owner": "kepano",
       "repo": "flexoki",
-      "stars": 3875,
+      "stars": 3879,
       "category": "Theme",
       "dedicated": true,
       "license": "MIT",
@@ -1662,7 +1662,7 @@
       "repo_url": "https://github.com/catppuccin/zed",
       "owner": "catppuccin",
       "repo": "zed",
-      "stars": 934,
+      "stars": 933,
       "category": "Theme",
       "dedicated": true,
       "license": "MIT",
@@ -1694,7 +1694,7 @@
       "repo_url": "https://github.com/catppuccin/zed-icons",
       "owner": "catppuccin",
       "repo": "zed-icons",
-      "stars": 312,
+      "stars": 311,
       "category": "Theme",
       "dedicated": true,
       "license": "MIT",
@@ -1827,7 +1827,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-02-22T02:32:46Z",
-      "pushed_at": "2026-11-29T09:30:32Z"
+      "pushed_at": "2026-11-30T10:40:28Z"
     },
     {
       "id": "github-theme",
@@ -2354,6 +2354,22 @@
       "pushed_at": "2025-11-05T18:50:48Z"
     },
     {
+      "id": "vscode-classic-themes",
+      "name": "VS Code Classics",
+      "description": "❤️ All 19 built-in Visual Studio Code color themes, ported to Zed.",
+      "version": "0.4.3",
+      "repo_url": "https://github.com/alanisme/vscode-themes-for-zed",
+      "owner": "alanisme",
+      "repo": "vscode-themes-for-zed",
+      "stars": 31,
+      "category": "Theme",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2026-03-09T00:14:00Z",
+      "pushed_at": "2026-11-02T13:53:43Z"
+    },
+    {
       "id": "jetbrains-new-ui-icons",
       "name": "JetBrains New UI Icon Theme",
       "description": "JetBrains New UI Icons Theme for Zed editor.",
@@ -2368,22 +2384,6 @@
       "maintained": true,
       "created_at": "2025-02-08T13:19:33Z",
       "pushed_at": "2026-08-24T13:42:07Z"
-    },
-    {
-      "id": "vscode-classic-themes",
-      "name": "VS Code Classics",
-      "description": "❤️ All 19 built-in Visual Studio Code color themes, ported to Zed.",
-      "version": "0.4.3",
-      "repo_url": "https://github.com/alanisme/vscode-themes-for-zed",
-      "owner": "alanisme",
-      "repo": "vscode-themes-for-zed",
-      "stars": 30,
-      "category": "Theme",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2026-03-09T00:14:00Z",
-      "pushed_at": "2026-11-02T13:53:43Z"
     },
     {
       "id": "gruvbox-material",
@@ -2848,6 +2848,22 @@
       "pushed_at": "2026-03-16T19:43:39Z"
     },
     {
+      "id": "vitesse-theme-refined",
+      "name": "Vitesse Theme Refined",
+      "description": "🏕 Refined Vitesse theme for Zed",
+      "version": "0.5.0",
+      "repo_url": "https://github.com/colinlienard/zed-vitesse-theme-refined",
+      "owner": "colinlienard",
+      "repo": "zed-vitesse-theme-refined",
+      "stars": 16,
+      "category": "Theme",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2024-12-24T17:08:39Z",
+      "pushed_at": "2026-08-30T15:06:37Z"
+    },
+    {
       "id": "one-dark-pro-max",
       "name": "One Dark Pro Max",
       "description": "Zed Theme: One Dark Pro Max :)",
@@ -2877,7 +2893,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-07-19T08:39:49Z",
-      "pushed_at": "2026-11-11T21:42:58Z"
+      "pushed_at": "2026-11-30T14:01:19Z"
     },
     {
       "id": "sublime-mariana-theme",
@@ -2896,26 +2912,10 @@
       "pushed_at": "2026-03-29T11:57:14Z"
     },
     {
-      "id": "vitesse-theme-refined",
-      "name": "Vitesse Theme Refined",
-      "description": "🏕 Refined Vitesse theme for Zed",
-      "version": "0.5.0",
-      "repo_url": "https://github.com/colinlienard/zed-vitesse-theme-refined",
-      "owner": "colinlienard",
-      "repo": "zed-vitesse-theme-refined",
-      "stars": 15,
-      "category": "Theme",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2024-12-24T17:08:39Z",
-      "pushed_at": "2026-08-30T15:06:37Z"
-    },
-    {
       "id": "ayu-darker",
       "name": "Ayu Darker Theme",
       "description": "A darker variant of the Ayu Dark theme for Zed.",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "repo_url": "https://github.com/k4yt3x/zed-theme-ayu-darker",
       "owner": "k4yt3x",
       "repo": "zed-theme-ayu-darker",
@@ -3915,6 +3915,22 @@
       "pushed_at": "2026-07-05T13:42:32Z"
     },
     {
+      "id": "dark-discord",
+      "name": "Discord Theme",
+      "description": "A theme for Zed inspired by Discord's new dark theme.",
+      "version": "2.0.0",
+      "repo_url": "https://github.com/zangetsu02/zed-discord-theme",
+      "owner": "zangetsu02",
+      "repo": "zed-discord-theme",
+      "stars": 7,
+      "category": "Theme",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": false,
+      "created_at": "2025-06-14T13:20:10Z",
+      "pushed_at": "2025-10-29T20:17:24Z"
+    },
+    {
       "id": "darkmatter-theme",
       "name": "Darkmatter Theme",
       "description": "Darkmatter theme based on Base16 Black Metal Bathory",
@@ -4106,22 +4122,6 @@
       "pushed_at": "2024-10-02T18:34:50Z"
     },
     {
-      "id": "dark-discord",
-      "name": "Discord Theme",
-      "description": "A theme for Zed inspired by Discord's new dark theme.",
-      "version": "2.0.0",
-      "repo_url": "https://github.com/zangetsu02/zed-discord-theme",
-      "owner": "zangetsu02",
-      "repo": "zed-discord-theme",
-      "stars": 6,
-      "category": "Theme",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": false,
-      "created_at": "2025-06-14T13:20:10Z",
-      "pushed_at": "2025-10-29T20:17:24Z"
-    },
-    {
       "id": "funky-theme",
       "name": "Funky Theme",
       "description": "Theme creado por MaxGB23, compatible en cualquier VSCode-based editor (VSCode, Cursor, Antigravity, etc.).",
@@ -4141,7 +4141,7 @@
       "id": "gentle-dark",
       "name": "Gentle Dark Theme",
       "description": "Dark theme for the Zed code editor",
-      "version": "1.2.2",
+      "version": "1.3.0",
       "repo_url": "https://github.com/gentlelionstudios/gentle-dark-zed",
       "owner": "gentlelionstudios",
       "repo": "gentle-dark-zed",
@@ -4535,6 +4535,22 @@
       "pushed_at": "2025-05-20T07:57:58Z"
     },
     {
+      "id": "falcon-theme",
+      "name": "Falcon Relaxing-Eyes Themes",
+      "description": "A gentle, eye-friendly themes to protect your eyesight for Zed. 一个温和的，对眼睛友好，保护视力的 Zed 护眼主题。",
+      "version": "1.0.10",
+      "repo_url": "https://github.com/panxiaoan/falcon-zed-themes",
+      "owner": "panxiaoan",
+      "repo": "falcon-zed-themes",
+      "stars": 5,
+      "category": "Theme",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2026-05-09T06:30:28Z",
+      "pushed_at": "2026-05-22T01:41:00Z"
+    },
+    {
       "id": "gafelson",
       "name": "gafelson Theme",
       "description": "A sleek, focused dark theme for Zed",
@@ -4914,22 +4930,6 @@
       "maintained": true,
       "created_at": "2026-05-04T17:31:58Z",
       "pushed_at": "2026-05-04T18:03:49Z"
-    },
-    {
-      "id": "falcon-theme",
-      "name": "Falcon Relaxing-Eyes Themes",
-      "description": "A gentle, eye-friendly themes to protect your eyesight for Zed. 一个温和的，对眼睛友好，保护视力的 Zed 护眼主题。",
-      "version": "1.0.10",
-      "repo_url": "https://github.com/panxiaoan/falcon-zed-themes",
-      "owner": "panxiaoan",
-      "repo": "falcon-zed-themes",
-      "stars": 4,
-      "category": "Theme",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2026-05-09T06:30:28Z",
-      "pushed_at": "2026-05-22T01:41:00Z"
     },
     {
       "id": "file-icons",
@@ -8696,7 +8696,7 @@
       "license": "BSD-3-Clause",
       "maintained": true,
       "created_at": "2021-01-14T18:16:43Z",
-      "pushed_at": "2026-11-26T06:12:30Z"
+      "pushed_at": "2026-11-30T05:16:11Z"
     },
     {
       "id": "simple-darker",
@@ -9078,7 +9078,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-10-13T22:18:12Z",
-      "pushed_at": "2026-11-22T18:05:57Z"
+      "pushed_at": "2026-11-29T18:06:03Z"
     },
     {
       "id": "zedrack-theme",
@@ -9276,7 +9276,7 @@
       "id": "astryx-theme",
       "name": "Astryx",
       "description": "Theme for all the people who code in deep dark spaces",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "repo_url": "https://github.com/BrankoSlavkov/astryx",
       "owner": "BrankoSlavkov",
       "repo": "astryx",
@@ -10664,7 +10664,7 @@
       "id": "heritage-theme",
       "name": "Heritage Themes",
       "description": "Colour themes drawn from the colour traditions of different cultures.",
-      "version": "1.3.2",
+      "version": "1.25.0",
       "repo_url": "https://github.com/heritage-themes/heritage-themes-zed",
       "owner": "heritage-themes",
       "repo": "heritage-themes-zed",
@@ -11204,7 +11204,7 @@
       "id": "max-theme",
       "name": "Max Theme",
       "description": "A dark theme for Zed with syntax highlighting based on One Dark.",
-      "version": "0.0.1",
+      "version": "0.0.2",
       "repo_url": "https://github.com/nricardoba/zed-max-theme",
       "owner": "nricardoba",
       "repo": "zed-max-theme",
@@ -11214,7 +11214,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-11-10T14:19:59Z",
-      "pushed_at": "2026-11-25T22:24:25Z"
+      "pushed_at": "2026-11-30T18:37:46Z"
     },
     {
       "id": "maya",
@@ -12347,7 +12347,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-04-28T16:41:12Z",
-      "pushed_at": "2026-11-29T15:17:28Z"
+      "pushed_at": "2026-11-29T15:39:29Z"
     },
     {
       "id": "seaglass-theme",
@@ -12960,7 +12960,7 @@
       "id": "truly-zen-theme",
       "name": "Truly Zen",
       "description": "A zed editor theme for total concentration.",
-      "version": "1.1.1",
+      "version": "1.2.1",
       "repo_url": "https://github.com/abhinaaaavvv/truly-zen-theme",
       "owner": "abhinaaaavvv",
       "repo": "truly-zen-theme",
@@ -13364,13 +13364,13 @@
       "repo_url": "https://github.com/clice-io/clice",
       "owner": "clice-io",
       "repo": "clice",
-      "stars": 2028,
+      "stars": 2031,
       "category": "Language",
       "dedicated": true,
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2024-07-25T04:42:24Z",
-      "pushed_at": "2026-11-29T10:24:22Z"
+      "pushed_at": "2026-11-30T07:46:55Z"
     },
     {
       "id": "lisette",
@@ -13380,13 +13380,13 @@
       "repo_url": "https://github.com/ivov/lisette",
       "owner": "ivov",
       "repo": "lisette",
-      "stars": 1628,
+      "stars": 1630,
       "category": "Language",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-03-21T14:02:38Z",
-      "pushed_at": "2026-11-29T14:50:41Z"
+      "pushed_at": "2026-11-30T17:56:34Z"
     },
     {
       "id": "biome",
@@ -13402,7 +13402,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-04-04T13:44:39Z",
-      "pushed_at": "2026-11-23T14:46:02Z"
+      "pushed_at": "2026-11-30T04:02:41Z"
     },
     {
       "id": "discord-presence",
@@ -13412,7 +13412,7 @@
       "repo_url": "https://github.com/xhyrom/zed-discord-presence",
       "owner": "xhyrom",
       "repo": "zed-discord-presence",
-      "stars": 482,
+      "stars": 483,
       "category": "Language",
       "dedicated": true,
       "license": "GPL-3.0",
@@ -13482,7 +13482,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-08-27T10:31:46Z",
-      "pushed_at": "2026-11-27T17:03:12Z"
+      "pushed_at": "2026-11-30T17:04:02Z"
     },
     {
       "id": "gdscript",
@@ -13552,7 +13552,7 @@
       "id": "fun-lang",
       "name": "Fun Lang",
       "description": "Fun is a statically-typed language that transpiles to C, combining safety and performance with C's efficiency.",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "repo_url": "https://github.com/omdxp/fun",
       "owner": "omdxp",
       "repo": "fun",
@@ -13588,7 +13588,7 @@
       "repo_url": "https://github.com/zed-extensions/csharp",
       "owner": "zed-extensions",
       "repo": "csharp",
-      "stars": 190,
+      "stars": 192,
       "category": "Language",
       "dedicated": true,
       "license": "Apache-2.0",
@@ -13923,7 +13923,7 @@
       "repo_url": "https://github.com/4teapo/zed-luau",
       "owner": "4teapo",
       "repo": "zed-luau",
-      "stars": 73,
+      "stars": 74,
       "category": "Language",
       "dedicated": true,
       "license": "MIT",
@@ -14599,7 +14599,7 @@
       "license": "AGPL-3.0",
       "maintained": true,
       "created_at": "2026-05-22T20:32:33Z",
-      "pushed_at": "2026-11-29T15:24:22Z"
+      "pushed_at": "2026-11-29T17:02:41Z"
     },
     {
       "id": "gotmpl",
@@ -15093,7 +15093,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2025-08-18T18:02:10Z",
-      "pushed_at": "2026-11-23T18:15:31Z"
+      "pushed_at": "2026-11-30T18:15:34Z"
     },
     {
       "id": "beancount",
@@ -15195,7 +15195,7 @@
       "id": "ltex",
       "name": "ltex",
       "description": "LTeX+ Language Server support for Zed",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "repo_url": "https://github.com/vitallium/zed-ltex",
       "owner": "vitallium",
       "repo": "zed-ltex",
@@ -15237,7 +15237,7 @@
       "license": "BSD-3-Clause",
       "maintained": true,
       "created_at": "2025-10-08T00:37:21Z",
-      "pushed_at": "2026-11-23T07:21:59Z"
+      "pushed_at": "2026-11-30T05:40:25Z"
     },
     {
       "id": "postgres-language-server",
@@ -15555,7 +15555,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-07-26T15:33:13Z",
-      "pushed_at": "2026-11-29T12:31:23Z"
+      "pushed_at": "2026-11-30T14:10:47Z"
     },
     {
       "id": "surrealql",
@@ -15955,6 +15955,22 @@
       "pushed_at": "2026-05-17T15:31:36Z"
     },
     {
+      "id": "html-jinja",
+      "name": "HTML-Jinja Template Support",
+      "description": "A hack Zed extension for HTML-Jinja support.",
+      "version": "0.1.0",
+      "repo_url": "https://github.com/JaagupAverin/html-jinja",
+      "owner": "JaagupAverin",
+      "repo": "html-jinja",
+      "stars": 10,
+      "category": "Language",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2025-03-03T18:07:48Z",
+      "pushed_at": "2026-11-09T12:27:43Z"
+    },
+    {
       "id": "hyprlang",
       "name": "Hyprlang",
       "description": "A Zed extension to add hyprlang syntax highlighting and language server support",
@@ -16038,7 +16054,7 @@
       "id": "dbt",
       "name": "dbt",
       "description": "DBT Language Support for Zed",
-      "version": "0.1.2",
+      "version": "0.2.0",
       "repo_url": "https://github.com/kylejbrk/zed-dbt",
       "owner": "kylejbrk",
       "repo": "zed-dbt",
@@ -16049,22 +16065,6 @@
       "maintained": true,
       "created_at": "2026-03-19T01:49:24Z",
       "pushed_at": "2026-11-27T18:12:41Z"
-    },
-    {
-      "id": "html-jinja",
-      "name": "HTML-Jinja Template Support",
-      "description": "A hack Zed extension for HTML-Jinja support.",
-      "version": "0.1.0",
-      "repo_url": "https://github.com/JaagupAverin/html-jinja",
-      "owner": "JaagupAverin",
-      "repo": "html-jinja",
-      "stars": 9,
-      "category": "Language",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2025-03-03T18:07:48Z",
-      "pushed_at": "2026-11-09T12:27:43Z"
     },
     {
       "id": "matlab",
@@ -16434,6 +16434,22 @@
       "pushed_at": "2026-05-02T13:13:17Z"
     },
     {
+      "id": "kulala-http",
+      "name": "Kulala HTTP",
+      "description": "😻Zed integration for Kulala, including syntax highlighting, code completion, and request sending.",
+      "version": "0.0.1",
+      "repo_url": "https://github.com/HusuSama/zed-kulala-http",
+      "owner": "HusuSama",
+      "repo": "zed-kulala-http",
+      "stars": 7,
+      "category": "Language",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2025-12-25T00:43:47Z",
+      "pushed_at": "2026-11-05T09:21:54Z"
+    },
+    {
       "id": "meson",
       "name": "Meson",
       "description": " Meson extension for the Zed code editor",
@@ -16607,7 +16623,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-09-06T06:07:53Z",
-      "pushed_at": "2026-11-27T07:30:53Z"
+      "pushed_at": "2026-11-30T10:26:19Z"
     },
     {
       "id": "coffeescript",
@@ -16704,22 +16720,6 @@
       "maintained": true,
       "created_at": "2025-05-13T08:42:51Z",
       "pushed_at": "2026-07-16T13:06:27Z"
-    },
-    {
-      "id": "kulala-http",
-      "name": "Kulala HTTP",
-      "description": "😻Zed integration for Kulala, including syntax highlighting, code completion, and request sending.",
-      "version": "0.0.1",
-      "repo_url": "https://github.com/HusuSama/zed-kulala-http",
-      "owner": "HusuSama",
-      "repo": "zed-kulala-http",
-      "stars": 6,
-      "category": "Language",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2025-12-25T00:43:47Z",
-      "pushed_at": "2026-11-05T09:21:54Z"
     },
     {
       "id": "ledger",
@@ -16895,7 +16895,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-12-20T06:14:46Z",
-      "pushed_at": "2026-11-27T11:03:58Z"
+      "pushed_at": "2026-11-29T20:40:47Z"
     },
     {
       "id": "cedar",
@@ -17945,6 +17945,22 @@
       "pushed_at": "2026-06-11T19:54:31Z"
     },
     {
+      "id": "languagetool-lsp",
+      "name": "LanguageTool",
+      "description": "Grammar and style checking for Zed using LanguageTool.",
+      "version": "0.2.1",
+      "repo_url": "https://github.com/mschuwalow/languagetool-zed-extension",
+      "owner": "mschuwalow",
+      "repo": "languagetool-zed-extension",
+      "stars": 3,
+      "category": "Language",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2026-05-24T09:27:55Z",
+      "pushed_at": "2026-09-25T15:41:38Z"
+    },
+    {
       "id": "mustache",
       "name": "Mustache",
       "description": "Mustache syntax highlighting support for Zed",
@@ -18470,22 +18486,6 @@
       "pushed_at": "2026-01-24T00:08:30Z"
     },
     {
-      "id": "languagetool-lsp",
-      "name": "LanguageTool",
-      "description": "Grammar and style checking for Zed using LanguageTool.",
-      "version": "0.2.1",
-      "repo_url": "https://github.com/mschuwalow/languagetool-zed-extension",
-      "owner": "mschuwalow",
-      "repo": "languagetool-zed-extension",
-      "stars": 2,
-      "category": "Language",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2026-05-24T09:27:55Z",
-      "pushed_at": "2026-09-25T15:41:38Z"
-    },
-    {
       "id": "linkerscript",
       "name": "Linker Script",
       "description": "Linker Script syntax highlighting Zed extension",
@@ -18851,7 +18851,7 @@
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2025-09-21T07:03:13Z",
-      "pushed_at": "2026-11-24T16:11:21Z"
+      "pushed_at": "2026-11-29T20:56:16Z"
     },
     {
       "id": "uiua",
@@ -19638,7 +19638,7 @@
       "id": "qlik",
       "name": "Qlik",
       "description": "Syntax highlighting for Qlik Sense / QlikView script files (.qvs)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "repo_url": "https://github.com/bintocher/zed-qlik-editor",
       "owner": "bintocher",
       "repo": "zed-qlik-editor",
@@ -20317,7 +20317,7 @@
       "category": "Language",
       "dedicated": true,
       "license": "MIT",
-      "maintained": true,
+      "maintained": false,
       "created_at": "2025-11-23T00:53:08Z",
       "pushed_at": "2025-11-29T19:01:19Z"
     },
@@ -20884,7 +20884,7 @@
       "id": "mach",
       "name": "Mach",
       "description": "Mach language support for Zed including syntax highlighting, indentation, and code outline",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "repo_url": "https://github.com/briar-systems/mach-zed",
       "owner": "briar-systems",
       "repo": "mach-zed",
@@ -21344,6 +21344,22 @@
       "pushed_at": "2025-11-16T06:44:24Z"
     },
     {
+      "id": "super-lang",
+      "name": "Super",
+      "description": "Zed extension for Super .super files: syntax highlighting, errors, completion and formatting.",
+      "version": "0.1.0",
+      "repo_url": "https://github.com/super-ts/super-extension-zed",
+      "owner": "super-ts",
+      "repo": "super-extension-zed",
+      "stars": 0,
+      "category": "Language",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2026-11-26T21:06:21Z",
+      "pushed_at": "2026-11-27T00:06:42Z"
+    },
+    {
       "id": "sway",
       "name": "Sway",
       "description": "Official zed extension for the sway language server.",
@@ -21712,6 +21728,22 @@
   ],
   "Tools": [
     {
+      "id": "sqruff",
+      "name": "Sqruff",
+      "description": "Fast SQL formatter/linter",
+      "version": "0.2.0",
+      "repo_url": "https://github.com/quarylabs/sqruff",
+      "owner": "quarylabs",
+      "repo": "sqruff",
+      "stars": 1428,
+      "category": "Tool",
+      "dedicated": true,
+      "license": "Apache-2.0",
+      "maintained": true,
+      "created_at": "2023-02-13T19:36:25Z",
+      "pushed_at": "2026-11-30T06:59:40Z"
+    },
+    {
       "id": "tombi",
       "name": "Tombi",
       "description": "TOML Formatter / Linter / Language Server",
@@ -21719,7 +21751,7 @@
       "repo_url": "https://github.com/tombi-toml/tombi",
       "owner": "tombi-toml",
       "repo": "tombi",
-      "stars": 1229,
+      "stars": 1231,
       "category": "Tool",
       "dedicated": true,
       "license": "MIT",
@@ -21735,13 +21767,13 @@
       "repo_url": "https://github.com/avifenesh/agnix",
       "owner": "avifenesh",
       "repo": "agnix",
-      "stars": 501,
+      "stars": 502,
       "category": "Tool",
       "dedicated": true,
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2026-01-30T23:54:10Z",
-      "pushed_at": "2026-11-29T10:08:27Z"
+      "pushed_at": "2026-11-30T10:25:46Z"
     },
     {
       "id": "csskit-lsp",
@@ -21757,7 +21789,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2023-08-04T19:08:33Z",
-      "pushed_at": "2026-11-29T10:56:30Z"
+      "pushed_at": "2026-11-30T18:36:08Z"
     },
     {
       "id": "panache-language-server",
@@ -21767,13 +21799,13 @@
       "repo_url": "https://github.com/jolars/panache",
       "owner": "jolars",
       "repo": "panache",
-      "stars": 251,
+      "stars": 252,
       "category": "Tool",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
       "created_at": "2025-09-03T09:23:26Z",
-      "pushed_at": "2026-11-29T10:39:07Z"
+      "pushed_at": "2026-11-30T15:59:02Z"
     },
     {
       "id": "postgres-context-server",
@@ -21868,7 +21900,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-05-20T14:18:18Z",
-      "pushed_at": "2026-08-21T02:10:14Z"
+      "pushed_at": "2026-11-30T04:37:50Z"
     },
     {
       "id": "typos",
@@ -21947,7 +21979,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-08-24T04:14:06Z",
-      "pushed_at": "2026-11-23T04:13:27Z"
+      "pushed_at": "2026-11-30T04:13:23Z"
     },
     {
       "id": "cargo-tom",
@@ -21978,7 +22010,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-03-29T19:12:38Z",
-      "pushed_at": "2026-11-29T11:05:52Z"
+      "pushed_at": "2026-11-30T10:33:27Z"
     },
     {
       "id": "mcp-server-figma",
@@ -22020,7 +22052,7 @@
       "repo_url": "https://github.com/EpicEric/duper",
       "owner": "EpicEric",
       "repo": "duper",
-      "stars": 40,
+      "stars": 41,
       "category": "Tool",
       "dedicated": true,
       "license": "MIT",
@@ -22425,7 +22457,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-03-26T12:00:34Z",
-      "pushed_at": "2026-11-29T15:18:25Z"
+      "pushed_at": "2026-11-29T16:06:53Z"
     },
     {
       "id": "auto-file-header",
@@ -22680,6 +22712,22 @@
       "pushed_at": "2024-05-18T17:05:08Z"
     },
     {
+      "id": "azure-context-server",
+      "name": "Azure Context Server",
+      "description": "Azure MCP Server support for the Zed editor",
+      "version": "1.0.0",
+      "repo_url": "https://github.com/oWretch/zed-extension-azure-mcp",
+      "owner": "oWretch",
+      "repo": "zed-extension-azure-mcp",
+      "stars": 5,
+      "category": "Tool",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": false,
+      "created_at": "2025-06-09T05:16:07Z",
+      "pushed_at": "2025-11-16T13:18:27Z"
+    },
+    {
       "id": "confluence-context-server",
       "name": "Confluence Context Server",
       "description": "Confluence Context Server",
@@ -22867,22 +22915,6 @@
       "maintained": true,
       "created_at": "2026-05-03T17:39:17Z",
       "pushed_at": "2026-11-29T07:46:15Z"
-    },
-    {
-      "id": "azure-context-server",
-      "name": "Azure Context Server",
-      "description": "Azure MCP Server support for the Zed editor",
-      "version": "1.0.0",
-      "repo_url": "https://github.com/oWretch/zed-extension-azure-mcp",
-      "owner": "oWretch",
-      "repo": "zed-extension-azure-mcp",
-      "stars": 4,
-      "category": "Tool",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": false,
-      "created_at": "2025-06-09T05:16:07Z",
-      "pushed_at": "2025-11-16T13:18:27Z"
     },
     {
       "id": "deps-language-server",
@@ -23972,7 +24004,7 @@
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2022-12-08T09:01:16Z",
-      "pushed_at": "2026-11-28T00:24:13Z"
+      "pushed_at": "2026-11-30T11:01:36Z"
     },
     {
       "id": "rust-glancer",
@@ -23982,7 +24014,7 @@
       "repo_url": "https://github.com/rust-glancer/rust-glancer",
       "owner": "rust-glancer",
       "repo": "rust-glancer",
-      "stars": 836,
+      "stars": 838,
       "category": "Other",
       "dedicated": true,
       "license": "Apache-2.0",
@@ -23998,7 +24030,7 @@
       "repo_url": "https://github.com/LalitMaganti/syntaqlite",
       "owner": "LalitMaganti",
       "repo": "syntaqlite",
-      "stars": 829,
+      "stars": 830,
       "category": "Other",
       "dedicated": true,
       "license": "Apache-2.0",
@@ -24030,13 +24062,13 @@
       "repo_url": "https://github.com/tsrx-org/tsrx",
       "owner": "tsrx-org",
       "repo": "tsrx",
-      "stars": 214,
+      "stars": 217,
       "category": "Other",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-08-24T19:37:39Z",
-      "pushed_at": "2026-11-28T14:00:41Z"
+      "pushed_at": "2026-11-30T18:33:43Z"
     },
     {
       "id": "jarl",
@@ -24116,7 +24148,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-06-07T21:25:46Z",
-      "pushed_at": "2026-11-29T14:53:32Z"
+      "pushed_at": "2026-11-30T15:43:42Z"
     },
     {
       "id": "rovo-lsp",
@@ -24158,13 +24190,13 @@
       "repo_url": "https://github.com/jolars/fatou",
       "owner": "jolars",
       "repo": "fatou",
-      "stars": 73,
+      "stars": 74,
       "category": "Other",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-06-16T07:23:23Z",
-      "pushed_at": "2026-11-26T08:38:04Z"
+      "pushed_at": "2026-11-30T10:13:18Z"
     },
     {
       "id": "one-dark-pro",
@@ -24244,7 +24276,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-03-17T06:20:35Z",
-      "pushed_at": "2026-11-29T08:23:54Z"
+      "pushed_at": "2026-11-30T16:26:23Z"
     },
     {
       "id": "probe-rs",
@@ -24677,6 +24709,22 @@
       "pushed_at": "2025-12-01T18:04:45Z"
     },
     {
+      "id": "path-server-lsp",
+      "name": "Path Server Lsp",
+      "description": "A fast and lightweight language server for path completion, highlight and navigation.",
+      "version": "1.4.4",
+      "repo_url": "https://github.com/kunlinglio/path-server",
+      "owner": "kunlinglio",
+      "repo": "path-server",
+      "stars": 11,
+      "category": "Other",
+      "dedicated": true,
+      "license": "Apache-2.0",
+      "maintained": true,
+      "created_at": "2026-03-01T11:11:22Z",
+      "pushed_at": "2026-11-14T10:00:36Z"
+    },
+    {
       "id": "php-snippets",
       "name": "PHP Snippets",
       "description": "A comprehensive collection of PHP snippets for Zed editor, designed to accelerate PHP development with intelligent autocomplete and placeholder support. ",
@@ -24722,23 +24770,7 @@
       "license": "EUPL-1.2",
       "maintained": true,
       "created_at": "2026-06-29T14:59:14Z",
-      "pushed_at": "2026-11-27T15:17:47Z"
-    },
-    {
-      "id": "path-server-lsp",
-      "name": "Path Server Lsp",
-      "description": "A fast and lightweight language server for path completion, highlight and navigation.",
-      "version": "1.4.4",
-      "repo_url": "https://github.com/kunlinglio/path-server",
-      "owner": "kunlinglio",
-      "repo": "path-server",
-      "stars": 10,
-      "category": "Other",
-      "dedicated": true,
-      "license": "Apache-2.0",
-      "maintained": true,
-      "created_at": "2026-03-01T11:11:22Z",
-      "pushed_at": "2026-11-14T10:00:36Z"
+      "pushed_at": "2026-11-30T15:11:21Z"
     },
     {
       "id": "unity-snippets",
@@ -24997,6 +25029,22 @@
       "pushed_at": "2026-05-31T13:19:44Z"
     },
     {
+      "id": "pypilot-language-server",
+      "name": "Pypilot Language Server",
+      "description": "PyPilot is a Zed extension that sets up deterministic Python environments. It handles version and hardware compatibility checks without making any AI API calls.",
+      "version": "1.4.0",
+      "repo_url": "https://github.com/pypilot-dev/pypilot",
+      "owner": "pypilot-dev",
+      "repo": "pypilot",
+      "stars": 5,
+      "category": "Other",
+      "dedicated": true,
+      "license": "Apache-2.0",
+      "maintained": true,
+      "created_at": "2026-07-24T18:06:26Z",
+      "pushed_at": "2026-11-23T05:39:58Z"
+    },
+    {
       "id": "react-snippets-es7",
       "name": "ES7+ React/Redux/React-Native snippets",
       "description": "Zed extension with converted React/Redux/React-Native snippets from the popular 'ES7+ React/Redux/React-Native snippets' VSCode extension.",
@@ -25107,22 +25155,6 @@
       "maintained": true,
       "created_at": "2024-11-21T08:14:42Z",
       "pushed_at": "2026-01-08T21:33:47Z"
-    },
-    {
-      "id": "pypilot-language-server",
-      "name": "Pypilot Language Server",
-      "description": "PyPilot is a Zed extension that sets up deterministic Python environments. It handles version and hardware compatibility checks without making any AI API calls.",
-      "version": "1.4.0",
-      "repo_url": "https://github.com/pypilot-dev/pypilot",
-      "owner": "pypilot-dev",
-      "repo": "pypilot",
-      "stars": 4,
-      "category": "Other",
-      "dedicated": true,
-      "license": "Apache-2.0",
-      "maintained": true,
-      "created_at": "2026-07-24T18:06:26Z",
-      "pushed_at": "2026-11-23T05:39:58Z"
     },
     {
       "id": "rose-pine-recast-theme",
@@ -25570,6 +25602,22 @@
       "maintained": true,
       "created_at": "2026-05-17T19:22:48Z",
       "pushed_at": "2026-05-25T04:34:29Z"
+    },
+    {
+      "id": "clearsight-theme",
+      "name": "Clearsight Theme",
+      "description": "Accessible VS Code theme: WCAG AA contrast on every color, colorblind-safe. Dark, Soft and Light.",
+      "version": "0.1.0",
+      "repo_url": "https://github.com/tms-outsource/clearsight-vscode",
+      "owner": "tms-outsource",
+      "repo": "clearsight-vscode",
+      "stars": 1,
+      "category": "Other",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2026-11-23T15:29:43Z",
+      "pushed_at": "2026-11-26T13:02:15Z"
     },
     {
       "id": "clockwork-gold-theme",
@@ -26149,7 +26197,7 @@
       "id": "electron-vue-theme",
       "name": "Electron Vue Theme",
       "description": "This is a cool theme for cool developers!!!",
-      "version": "0.0.1",
+      "version": "0.1.0",
       "repo_url": "https://github.com/Drew-Chase/electron-vue-themes",
       "owner": "Drew-Chase",
       "repo": "electron-vue-themes",
@@ -26735,7 +26783,7 @@
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2026-08-28T16:18:16Z",
-      "pushed_at": "2026-11-29T15:18:24Z"
+      "pushed_at": "2026-11-29T22:26:02Z"
     },
     {
       "id": "snippet-iwonder",
@@ -26834,6 +26882,6 @@
       "pushed_at": "2026-03-18T21:32:50Z"
     }
   ],
-  "TotalCount": 1582,
-  "UpdatedAt": "2026-11-29"
+  "TotalCount": 1585,
+  "UpdatedAt": "2026-11-30"
 }
