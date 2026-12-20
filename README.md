@@ -16,7 +16,7 @@
 </p>
 
 <p>
-  <sub>Fully automated · Data sourced from the <a href="https://github.com/zed-industries/extensions">official Zed extension registry</a> · Last update: <strong>2026-12-19</strong></sub>
+  <sub>Fully automated · Data sourced from the <a href="https://github.com/zed-industries/extensions">official Zed extension registry</a> · Last update: <strong>2026-12-20</strong></sub>
 </p>
 
 </div>
@@ -60,21 +60,21 @@ The most popular Zed extensions ranked by GitHub stars.
 | 3 | [Clice](https://github.com/clice-io/clice) | 2.2k | 🌐 Language | Active | A C/C++, Objective-C and CUDA language server built on Clang: crash-isolated worker processes, C++20 modules and comp... |
 | 4 | [Civet](https://github.com/DanielXMoore/Civet) | 2.0k | 📦 Other | Active | A TypeScript superset that favors more types and less typing |
 | 5 | [Lisette](https://github.com/ivov/lisette) | 1.6k | 🌐 Language | Active | A little language inspired by Rust that compiles to Go |
-| 6 | [Sqruff](https://github.com/quarylabs/sqruff) | 1.4k | 🔧 Tool | Active | Fast SQL formatter/linter |
-| 7 | [Bugstalker Dap](https://github.com/godzie44/BugStalker) | 1.4k | 📦 Other | Active | Rust debugger for Linux x86-64 |
+| 6 | [Bugstalker Dap](https://github.com/godzie44/BugStalker) | 1.4k | 📦 Other | Active | Rust debugger for Linux x86-64 |
+| 7 | [Sqruff](https://github.com/quarylabs/sqruff) | 1.4k | 🔧 Tool | Active | Fast SQL formatter/linter |
 | 8 | [Tombi](https://github.com/tombi-toml/tombi) | 1.3k | 🔧 Tool | Active | TOML Formatter / Linter / Language Server |
 | 9 | [Veryl](https://github.com/veryl-lang/veryl) | 1.1k | 📦 Other | Active | Veryl: A Modern Hardware Description Language |
-| 10 | [Catppuccin](https://github.com/catppuccin/zed) | 938 | 🎨 Theme | Active | 🦀 Soothing pastel theme for Zed |
-| 11 | [Rust Glancer](https://github.com/rust-glancer/rust-glancer) | 891 | 📦 Other | Active | Lightweight Rust LSP optimized for low memory usage |
+| 10 | [Catppuccin](https://github.com/catppuccin/zed) | 939 | 🎨 Theme | Active | 🦀 Soothing pastel theme for Zed |
+| 11 | [Rust Glancer](https://github.com/rust-glancer/rust-glancer) | 893 | 📦 Other | Active | Lightweight Rust LSP optimized for low memory usage |
 | 12 | [Syntaqlite Lsp](https://github.com/LalitMaganti/syntaqlite) | 831 | 📦 Other | Active | A fast parser, formatter, static analyzer, and language server for SQLite SQL. |
 | 13 | [Agnix](https://github.com/avifenesh/agnix) | 524 | 🔧 Tool | Active | The missing linter and lsp for AI coding assistants. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP. Plugin for ... |
 | 14 | [Biome](https://github.com/biomejs/biome-zed) | 514 | 🌐 Language | Active | Biome extension for Zed |
-| 15 | [Discord Presence](https://github.com/xhyrom/zed-discord-presence) | 493 | 🌐 Language | Active | extension for zed that adds support for discord rich presence using lsp |
+| 15 | [Discord Presence](https://github.com/xhyrom/zed-discord-presence) | 495 | 🌐 Language | Active | extension for zed that adds support for discord rich presence using lsp |
 | 16 | [Air](https://github.com/posit-dev/air) | 453 | 📦 Other | Active | R formatter and language server |
-| 17 | [Oxc](https://github.com/oxc-project/oxc-zed) | 353 | 🌐 Language | Active | Oxc extension for Zed |
+| 17 | [Oxc](https://github.com/oxc-project/oxc-zed) | 354 | 🌐 Language | Active | Oxc extension for Zed |
 | 18 | [Catppuccin Blur](https://github.com/jenslys/zed-catppuccin-blur) | 347 | 🎨 Theme | Active | Catppuccin Theme but as blurred variants + custom ones |
 | 19 | [Csskit Lsp](https://github.com/csskit/csskit) | 346 | 🔧 Tool | Active | Refreshing CSS |
-| 20 | [Catppuccin Icons](https://github.com/catppuccin/zed-icons) | 315 | 🎨 Theme | Active | 🦊 Soothing pastel icons for Zed |
+| 20 | [Catppuccin Icons](https://github.com/catppuccin/zed-icons) | 316 | 🎨 Theme | Active | 🦊 Soothing pastel icons for Zed |
 | 21 | [TypeScript Language Server](https://github.com/zed-extensions/tsgo) | 282 | 🌐 Language | Active | Extension for Zed to support TypeScript Native |
 | 22 | [Panache Language Server](https://github.com/jolars/panache) | 256 | 🔧 Tool | Active | Language server, formatter, and linter for Quarto and other Markdown flavors |
 | 23 | [Java](https://github.com/zed-extensions/java) | 235 | 🌐 Language | Active | Extension for Zed to support Java |
@@ -94,9 +94,9 @@ The most popular Zed extensions ranked by GitHub stars.
 | 37 | [macOS Classic Theme](https://github.com/huacnlee/zed-theme-macos-classic) | 180 | 🎨 Theme | Active | A macOS native style theme for Zed, let it same like native app in macOS. |
 | 38 | [Jarl](https://github.com/etiennebacher/jarl) | 174 | 📦 Other | Active | Just another R linter |
 | 39 | [Lini](https://github.com/monfa-red/lini) | 169 | 📦 Other | Active | One small language for every figure from plain text — diagrams, charts, sequences, mindmaps, trees, ER schemas, sch... |
-| 40 | [Zedokai](https://github.com/slymax/zedokai) | 163 | 🎨 Theme | Active | a theme for Zed based on the Monokai Pro color scheme |
-| 41 | [Angular](https://github.com/nathansbradshaw/zed-angular) | 161 | 🌐 Language | Active | Angular Language support |
-| 42 | [Git Firefly](https://github.com/d1y/git_firefly) | 161 | 🌐 Language | Active | Provides Git Syntax Highlighting |
+| 40 | [Git Firefly](https://github.com/d1y/git_firefly) | 163 | 🌐 Language | Active | Provides Git Syntax Highlighting |
+| 41 | [Zedokai](https://github.com/slymax/zedokai) | 163 | 🎨 Theme | Active | a theme for Zed based on the Monokai Pro color scheme |
+| 42 | [Angular](https://github.com/nathansbradshaw/zed-angular) | 161 | 🌐 Language | Active | Angular Language support |
 | 43 | [LaTeX](https://github.com/rzukic/zed-latex) | 161 | 🌐 Language | Active | LaTeX language server and syntax highlighting for Zed. See wiki on GitHub for help. |
 | 44 | [Swift](https://github.com/samuser107/zed-swift-extension) | 150 | 🌐 Language | Active | Extension for Zed to support Swift |
 | 45 | [Ruby](https://github.com/zed-extensions/ruby) | 143 | 🌐 Language | Active | The Ruby language support for Zed editor |
@@ -116,26 +116,26 @@ Extensions gaining the most stars over the past 7 days.
 
 | Extension | Stars | Growth | Description |
 |-----------|------:|-------:|-------------|
-| [Slint](https://github.com/slint-ui/slint) | 25.1k | 🔥 +82 | Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python ... |
-| [Fallow](https://github.com/fallow-rs/fallow) | 5.5k | 🔥 +45 | Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architectu... |
-| [Flexoki Themes](https://github.com/kepano/flexoki) | 4.0k | 🔥 +41 | An inky color scheme for prose and code. |
+| [Slint](https://github.com/slint-ui/slint) | 25.1k | 🔥 +79 | Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python ... |
+| [Fallow](https://github.com/fallow-rs/fallow) | 5.5k | 🔥 +44 | Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architectu... |
+| [Flexoki Themes](https://github.com/kepano/flexoki) | 4.0k | 🔥 +42 | An inky color scheme for prose and code. |
 | [Clice](https://github.com/clice-io/clice) | 2.2k | +36 | A C/C++, Objective-C and CUDA language server built on Clang: crash-isolated worker processes, C++20 modules and comp... |
-| [Rust Glancer](https://github.com/rust-glancer/rust-glancer) | 891 | +19 | Lightweight Rust LSP optimized for low memory usage |
+| [Rust Glancer](https://github.com/rust-glancer/rust-glancer) | 893 | +19 | Lightweight Rust LSP optimized for low memory usage |
+| [Tombi](https://github.com/tombi-toml/tombi) | 1.3k | +10 | TOML Formatter / Linter / Language Server |
 | [Lisette](https://github.com/ivov/lisette) | 1.6k | +8 | A little language inspired by Rust that compiles to Go |
-| [Tombi](https://github.com/tombi-toml/tombi) | 1.3k | +8 | TOML Formatter / Linter / Language Server |
-| [Agnix](https://github.com/avifenesh/agnix) | 524 | +7 | The missing linter and lsp for AI coding assistants. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP. Plugin for ... |
-| [Catppuccin](https://github.com/catppuccin/zed) | 938 | +4 | 🦀 Soothing pastel theme for Zed |
+| [Veryl](https://github.com/veryl-lang/veryl) | 1.1k | +8 | Veryl: A Modern Hardware Description Language |
+| [Agnix](https://github.com/avifenesh/agnix) | 524 | +6 | The missing linter and lsp for AI coding assistants. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP. Plugin for ... |
+| [Catppuccin](https://github.com/catppuccin/zed) | 939 | +5 | 🦀 Soothing pastel theme for Zed |
 | [Css Modules Kit](https://github.com/mizdra/css-modules-kit) | 214 | +4 | A toolkit for making CSS Modules useful. |
 | [Lean 4](https://github.com/blackbird314/zed-lean4) | 73 | +4 | Lean 4 support for Zed, with proof goals, Unicode input, diagnostics, and snippets. |
-| [Panache Language Server](https://github.com/jolars/panache) | 256 | +4 | Language server, formatter, and linter for Quarto and other Markdown flavors |
-| [Veryl](https://github.com/veryl-lang/veryl) | 1.1k | +4 | Veryl: A Modern Hardware Description Language |
+| [Catppuccin Icons](https://github.com/catppuccin/zed-icons) | 316 | +3 | 🦊 Soothing pastel icons for Zed |
+| [Discord Presence](https://github.com/xhyrom/zed-discord-presence) | 495 | +3 | extension for zed that adds support for discord rich presence using lsp |
 | [Fatou Language Server](https://github.com/jolars/fatou) | 80 | +3 | Fast and lean Julia language server, formatter, and linter |
+| [Panache Language Server](https://github.com/jolars/panache) | 256 | +3 | Language server, formatter, and linter for Quarto and other Markdown flavors |
+| [Sora Theme](https://github.com/Aejkatappaja/sora) | 82 | +3 | 空 A deep colorscheme for Neovim. Ethereal cyan, muted accents, near-black canvas. |
 | [Tsrx](https://github.com/tsrx-org/tsrx) | 226 | +3 | TSRX language, compilers, tooling, and editor integrations |
 | [Air](https://github.com/posit-dev/air) | 453 | +2 | R formatter and language server |
-| [Bylaws Lsp](https://github.com/theblixguy/swift-bylaws) | 56 | +2 | Architectural linting for Swift developers and coding agents |
-| [Catppuccin Icons](https://github.com/catppuccin/zed-icons) | 315 | +2 | 🦊 Soothing pastel icons for Zed |
-| [Csskit Lsp](https://github.com/csskit/csskit) | 346 | +2 | Refreshing CSS |
-| [Java](https://github.com/zed-extensions/java) | 235 | +2 | Extension for Zed to support Java |
+| [Badness Language Server](https://github.com/jolars/badness) | 123 | +2 | LaTeX language server, formatter, and linter |
 
 
 <div align="right"><sub><a href="#contents">↑ Back to top</a></sub></div>
@@ -188,9 +188,9 @@ Color themes and icon packs for Zed.
 |--:|-----------|------:|-------------|
 | 1 | [Flexoki Themes](https://github.com/kepano/flexoki) | 4.0k | An inky color scheme for prose and code. |
 | 2 | [Aura Theme](https://github.com/daltonmenezes/aura-theme) | 3.8k | ✨ A beautiful dark theme for your favorite apps. |
-| 3 | [Catppuccin](https://github.com/catppuccin/zed) | 938 | 🦀 Soothing pastel theme for Zed |
+| 3 | [Catppuccin](https://github.com/catppuccin/zed) | 939 | 🦀 Soothing pastel theme for Zed |
 | 4 | [Catppuccin Blur](https://github.com/jenslys/zed-catppuccin-blur) | 347 | Catppuccin Theme but as blurred variants + custom ones |
-| 5 | [Catppuccin Icons](https://github.com/catppuccin/zed-icons) | 315 | 🦊 Soothing pastel icons for Zed |
+| 5 | [Catppuccin Icons](https://github.com/catppuccin/zed-icons) | 316 | 🦊 Soothing pastel icons for Zed |
 | 6 | [Nightfox](https://github.com/cange/nightfox.zed) | 199 | 🦊 Zed editor theme ported from Neovim |
 | 7 | [Cendre Theme](https://github.com/Aejkatappaja/cendre) | 182 | A dark colorscheme for Neovim. One wood fire, taken apart: five pigments, none of them chosen. |
 | 8 | [macOS Classic Theme](https://github.com/huacnlee/zed-theme-macos-classic) | 180 | A macOS native style theme for Zed, let it same like native app in macOS. |
@@ -205,9 +205,9 @@ Color themes and icon packs for Zed.
 | 17 | [XY-Zed Theme](https://github.com/zarifpour/xy-zed) | 91 | 🐈‍⬛ A sleek and sophisticated dark theme for Zed with vibrant, intelligent syntax highlighting. |
 | 18 | [Lumin](https://github.com/frypan05/Lumin) | 87 | Minimalistic everyday theme for Zed. |
 | 19 | [Dracula](https://github.com/dracula/zed) | 86 | 🧛🏻‍♂️ Dark theme for Zed |
-| 20 | [Kanagawa Themes](https://github.com/ethangilmore/zed-kanagawa) | 81 | 🌊 Zed port of rebelot's Kanagawa.nvim theme |
-| 21 | [Kanso Theme](https://github.com/webhooked/kanso-zed) | 81 | A dark theme that invites focus, not attention. An elegant evolution of the original Kanagawa theme. |
-| 22 | [Sora Theme](https://github.com/Aejkatappaja/sora) | 81 | 空 A deep colorscheme for Neovim. Ethereal cyan, muted accents, near-black canvas. |
+| 20 | [Sora Theme](https://github.com/Aejkatappaja/sora) | 82 | 空 A deep colorscheme for Neovim. Ethereal cyan, muted accents, near-black canvas. |
+| 21 | [Kanagawa Themes](https://github.com/ethangilmore/zed-kanagawa) | 81 | 🌊 Zed port of rebelot's Kanagawa.nvim theme |
+| 22 | [Kanso Theme](https://github.com/webhooked/kanso-zed) | 81 | A dark theme that invites focus, not attention. An elegant evolution of the original Kanagawa theme. |
 | 23 | [Xcode Themes](https://github.com/skarline/zed-xcode-themes) | 79 | 🍎 Recreate Xcode's native feel in Zed with authentic themes for a seamless, Apple-inspired coding environment. |
 | 24 | [Pierre Theme](https://github.com/pierrecomputer/theme) | 77 | Custom theme for VS Code, Zed, and Shiki projects. Built with Pierre's color scheme. |
 | 25 | [Rosé Pine](https://github.com/rose-pine/zed) | 70 | Soho vibes for Zed |
@@ -933,8 +933,8 @@ Programming language support — syntax highlighting, tree-sitter grammars, and 
 | 1 | [Clice](https://github.com/clice-io/clice) | 2.2k | A C/C++, Objective-C and CUDA language server built on Clang: crash-isolated worker processes, C++20 modules and comp... |
 | 2 | [Lisette](https://github.com/ivov/lisette) | 1.6k | A little language inspired by Rust that compiles to Go |
 | 3 | [Biome](https://github.com/biomejs/biome-zed) | 514 | Biome extension for Zed |
-| 4 | [Discord Presence](https://github.com/xhyrom/zed-discord-presence) | 493 | extension for zed that adds support for discord rich presence using lsp |
-| 5 | [Oxc](https://github.com/oxc-project/oxc-zed) | 353 | Oxc extension for Zed |
+| 4 | [Discord Presence](https://github.com/xhyrom/zed-discord-presence) | 495 | extension for zed that adds support for discord rich presence using lsp |
+| 5 | [Oxc](https://github.com/oxc-project/oxc-zed) | 354 | Oxc extension for Zed |
 | 6 | [TypeScript Language Server](https://github.com/zed-extensions/tsgo) | 282 | Extension for Zed to support TypeScript Native |
 | 7 | [Java](https://github.com/zed-extensions/java) | 235 | Extension for Zed to support Java |
 | 8 | [wakatime](https://github.com/wakatime/zed-wakatime) | 227 | Zed plugin for automatic time tracking and metrics generated from your programming activity. |
@@ -946,8 +946,8 @@ Programming language support — syntax highlighting, tree-sitter grammars, and 
 | 14 | [Fun Web Theme](https://github.com/omdxp/fun) | 198 | Fun is a statically-typed language that transpiles to C, combining safety and performance with C's efficiency. |
 | 15 | [C#](https://github.com/zed-extensions/csharp) | 195 | C# support |
 | 16 | [Comments Highlighter](https://github.com/thedadams/zed-comment) | 191 | A comment extension for the Zed editor |
-| 17 | [Angular](https://github.com/nathansbradshaw/zed-angular) | 161 | Angular Language support |
-| 18 | [Git Firefly](https://github.com/d1y/git_firefly) | 161 | Provides Git Syntax Highlighting |
+| 17 | [Git Firefly](https://github.com/d1y/git_firefly) | 163 | Provides Git Syntax Highlighting |
+| 18 | [Angular](https://github.com/nathansbradshaw/zed-angular) | 161 | Angular Language support |
 | 19 | [LaTeX](https://github.com/rzukic/zed-latex) | 161 | LaTeX language server and syntax highlighting for Zed. See wiki on GitHub for help. |
 | 20 | [Swift](https://github.com/samuser107/zed-swift-extension) | 150 | Extension for Zed to support Swift |
 | 21 | [Ruby](https://github.com/zed-extensions/ruby) | 143 | The Ruby language support for Zed editor |
@@ -963,7 +963,7 @@ Programming language support — syntax highlighting, tree-sitter grammars, and 
 | 31 | [Zig](https://github.com/zed-extensions/zig) | 99 | Zig support |
 | 32 | [PHP](https://github.com/zed-extensions/php) | 96 | PHP Zed Extension |
 | 33 | [Dockerfile](https://github.com/zed-extensions/dockerfile) | 92 | Dockerfile and Docker Compose support. |
-| 34 | [SQL](https://github.com/zed-extensions/sql) | 87 | SQL language support for Zed |
+| 34 | [SQL](https://github.com/zed-extensions/sql) | 88 | SQL language support for Zed |
 | 35 | [Mermaid](https://github.com/gabeidx/zed-mermaid) | 84 | Mermaid support for Zed |
 | 36 | [Luau](https://github.com/4teapo/zed-luau) | 74 | A Zed extension adding Luau support. |
 | 37 | [Lean 4](https://github.com/blackbird314/zed-lean4) | 73 | Lean 4 support for Zed, with proof goals, Unicode input, diagnostics, and snippets. |
@@ -971,9 +971,9 @@ Programming language support — syntax highlighting, tree-sitter grammars, and 
 | 39 | [Styx](https://github.com/bearcove/styx) | 70 | STYX: at least it's not YAML |
 | 40 | [Astro](https://github.com/zed-extensions/astro) | 67 | Astro support |
 | 41 | [env](https://github.com/zarifpour/zed-env) | 66 | 🔐 env support for Zed. |
-| 42 | [Ansible](https://github.com/kartikvashistha/zed-ansible) | 65 | Ansible Extension for the Zed editor |
-| 43 | [Basher](https://github.com/zed-extensions/bash) | 65 | Bash-language-server support |
-| 44 | [Rainbow CSV](https://github.com/weartist/zed-rainbow-csv) | 65 | 🌈Rainbow CSV - zed extension: Highlight CSV with different rainbow colors to make them more readable |
+| 42 | [Rainbow CSV](https://github.com/weartist/zed-rainbow-csv) | 66 | 🌈Rainbow CSV - zed extension: Highlight CSV with different rainbow colors to make them more readable |
+| 43 | [Ansible](https://github.com/kartikvashistha/zed-ansible) | 65 | Ansible Extension for the Zed editor |
+| 44 | [Basher](https://github.com/zed-extensions/bash) | 65 | Bash-language-server support |
 | 45 | [Elixir](https://github.com/zed-extensions/elixir) | 63 | Elixir support |
 | 46 | [Pyrefly](https://github.com/zed-extensions/pyrefly) | 63 | Support for the Pyrefly Python LSP in Zed |
 | 47 | [Gleam](https://github.com/gleam-lang/zed-gleam) | 62 | Gleam language support for Zed |
@@ -1005,10 +1005,10 @@ Programming language support — syntax highlighting, tree-sitter grammars, and 
 | 73 | [Starlark](https://github.com/zaucy/zed-starlark) | 38 | Zed Starlark Extension |
 | 74 | [Nu](https://github.com/zed-extensions/nu) | 37 | Zed support for the Nu language (https://www.nushell.sh) |
 | 75 | [Ty](https://github.com/zed-extensions/ty) | 37 | An extremely fast Python type checker and language server, written in Rust. |
-| 76 | [Gotmpl](https://github.com/hjr265/zed-gotmpl) | 36 | Go template (gotmpl, gohtml) support for Zed |
-| 77 | [Make](https://github.com/caius/zed-make) | 36 | Zed Language Extension for Make |
-| 78 | [SCSS & SASS](https://github.com/bajrangCoder/zed-scss) | 36 | SCSS and SASS support for Zed |
-| 79 | [Yayamlls](https://github.com/home-operations/yayamlls) | 36 | YAML language server in Go. Schema-driven diagnostics, completion, hover; pluggable rendering for Flux HelmRelease an... |
+| 76 | [Yayamlls](https://github.com/home-operations/yayamlls) | 37 | YAML language server in Go. Schema-driven diagnostics, completion, hover; pluggable rendering for Flux HelmRelease an... |
+| 77 | [Gotmpl](https://github.com/hjr265/zed-gotmpl) | 36 | Go template (gotmpl, gohtml) support for Zed |
+| 78 | [Make](https://github.com/caius/zed-make) | 36 | Zed Language Extension for Make |
+| 79 | [SCSS & SASS](https://github.com/bajrangCoder/zed-scss) | 36 | SCSS and SASS support for Zed |
 | 80 | [Design Tokens](https://github.com/bennypowers/asimonim) | 35 | The Design Tokens Multitool. CLI and go library; LSP and MCP; Generator and converter |
 | 81 | [OCaml](https://github.com/zed-extensions/ocaml) | 35 | OCaml support |
 | 82 | [XML](https://github.com/sweetppro/zed-xml) | 35 | XML syntax highlighting for Zed |
@@ -1101,13 +1101,13 @@ Programming language support — syntax highlighting, tree-sitter grammars, and 
 | 169 | [AutoHotkey](https://github.com/alfredomtx/tree-sitter-autohotkey) | 9 | Tree-sitter grammar, LSP and debugger for the AutoHotkey V1 scripting language, packaged as a Zed extension |
 | 170 | [CSS Variables (LSP)](https://github.com/lmn451/css-variables-zed) | 9 | Project-wide CSS custom property intelligence for Zed: completion, hover, navigation, rename, diagnostics, and color ... |
 | 171 | [dbt](https://github.com/kylejbrk/zed-dbt) | 9 | DBT Language Support for Zed |
-| 172 | [MATLAB](https://github.com/zed-extensions/matlab) | 9 | A MATLAB extension for Zed |
-| 173 | [Pkl](https://github.com/Moshyfawn/pkl-zed) | 9 | Pkl extension for Zed |
-| 174 | [Scheme](https://github.com/zed-extensions/scheme) | 9 | Zed Scheme Extension |
-| 175 | [Agda](https://github.com/haohanyang/agda-zed) | 8 | Agda language support for Zed editor |
-| 176 | [Amber](https://github.com/Ph0enixKM/zed-amber-extension) | 8 | 🔌 Amber language support for Zed code editor |
-| 177 | [EmmyLua](https://github.com/EmmyLuaLs/Zed-EmmyLua) | 8 | Advanced Lua language support with EmmyLua annotations, intelligent completions, powerful diagnostics and Debug Adapt... |
-| 178 | [hackatime](https://github.com/espcaa/zed-hackatime) | 8 | a fork of the zed wakatime plugin with enhanced time tracking and better wakatime spec compliance |
+| 172 | [hackatime](https://github.com/espcaa/zed-hackatime) | 9 | a fork of the zed wakatime plugin with enhanced time tracking and better wakatime spec compliance |
+| 173 | [MATLAB](https://github.com/zed-extensions/matlab) | 9 | A MATLAB extension for Zed |
+| 174 | [Pkl](https://github.com/Moshyfawn/pkl-zed) | 9 | Pkl extension for Zed |
+| 175 | [Scheme](https://github.com/zed-extensions/scheme) | 9 | Zed Scheme Extension |
+| 176 | [Agda](https://github.com/haohanyang/agda-zed) | 8 | Agda language support for Zed editor |
+| 177 | [Amber](https://github.com/Ph0enixKM/zed-amber-extension) | 8 | 🔌 Amber language support for Zed code editor |
+| 178 | [EmmyLua](https://github.com/EmmyLuaLs/Zed-EmmyLua) | 8 | Advanced Lua language support with EmmyLua annotations, intelligent completions, powerful diagnostics and Debug Adapt... |
 | 179 | [hledger](https://github.com/juev/hledger-zed) | 8 | Zed extension for hledger journal files with LSP integration |
 | 180 | [LikeC4](https://github.com/Lenivvenil/zed-likec4) | 8 | LikeC4 architecture-as-code language support for Zed |
 | 181 | [Meson](https://github.com/jobpaardekooper/zed-meson) | 8 |  Meson extension for the Zed code editor |
@@ -1484,13 +1484,13 @@ Developer tools — linters, formatters, LSP integrations, and productivity exte
 | 16 | [Bylaws Lsp](https://github.com/theblixguy/swift-bylaws) | 56 | Architectural linting for Swift developers and coding agents |
 | 17 | [CargoTom](https://github.com/frederik-uni/zed-cargotom) | 51 | Cargo.toml LSP zed extension |
 | 18 | [Arity Language Server](https://github.com/jolars/arity) | 49 | Language server, formatter, and linter for R |
-| 19 | [Framelink Figma MCP Server](https://github.com/LoamStudios/zed-mcp-server-figma) | 43 | A Framelink Figma MCP server extension for Zed |
-| 20 | [Depsy Lsp](https://github.com/mpiton/zed-depsy) | 42 | Dependi extension for the Zed editor — manage and update dependencies inline |
+| 19 | [Depsy Lsp](https://github.com/mpiton/zed-depsy) | 43 | Dependi extension for the Zed editor — manage and update dependencies inline |
+| 20 | [Framelink Figma MCP Server](https://github.com/LoamStudios/zed-mcp-server-figma) | 43 | A Framelink Figma MCP server extension for Zed |
 | 21 | [Duper](https://github.com/EpicEric/duper) | 41 | The format that's super! Mirror of https://codeberg.org/duper/duper |
 | 22 | [Metal](https://github.com/computer-graphics-tools/metal-analyzer) | 38 | Metal LSP for VSCode, Cursor, Zed and IntelliJ |
 | 23 | [Codebook Spell Checker](https://github.com/blopker/codebook-zed) | 30 | Codebook Zed extension |
 | 24 | [Brave Search MCP Server](https://github.com/zed-extensions/mcp-server-brave-search) | 30 | MCP Server for Brave Search |
-| 25 | [Exa MCP Server](https://github.com/exa-labs/zed-exa-mcp-extension) | 29 | Zed extension for Exa's MCP server |
+| 25 | [Exa MCP Server](https://github.com/exa-labs/zed-exa-mcp-extension) | 30 | Zed extension for Exa's MCP server |
 | 26 | [Container Use MCP Server](https://github.com/danilo-leal/zed-container-use-mcp) | 28 | Containerized environments for coding agents. |
 | 27 | [Chrome DevTools MCP](https://github.com/gohryt/chrome-devtools-mcp-zed) | 26 | Model Context Server for Chrome DevTools MCP |
 | 28 | [shadcn/ui MCP](https://github.com/MrUprizing/zed-mcp-server-shadcn) | 25 | Shadcn UI MCP Extension for Zed |
@@ -1620,7 +1620,7 @@ Extensions that don't fit neatly into the categories above.
 | 1 | [Civet](https://github.com/DanielXMoore/Civet) | 2.0k | A TypeScript superset that favors more types and less typing |
 | 2 | [Bugstalker Dap](https://github.com/godzie44/BugStalker) | 1.4k | Rust debugger for Linux x86-64 |
 | 3 | [Veryl](https://github.com/veryl-lang/veryl) | 1.1k | Veryl: A Modern Hardware Description Language |
-| 4 | [Rust Glancer](https://github.com/rust-glancer/rust-glancer) | 891 | Lightweight Rust LSP optimized for low memory usage |
+| 4 | [Rust Glancer](https://github.com/rust-glancer/rust-glancer) | 893 | Lightweight Rust LSP optimized for low memory usage |
 | 5 | [Syntaqlite Lsp](https://github.com/LalitMaganti/syntaqlite) | 831 | A fast parser, formatter, static analyzer, and language server for SQLite SQL. |
 | 6 | [Air](https://github.com/posit-dev/air) | 453 | R formatter and language server |
 | 7 | [Tsrx](https://github.com/tsrx-org/tsrx) | 226 | TSRX language, compilers, tooling, and editor integrations |
@@ -1628,10 +1628,10 @@ Extensions that don't fit neatly into the categories above.
 | 9 | [Lini](https://github.com/monfa-red/lini) | 169 | One small language for every figure from plain text — diagrams, charts, sequences, mindmaps, trees, ER schemas, sch... |
 | 10 | [Compline](https://github.com/jblais493/compline) | 133 | A color palette for Deep contemplation and work |
 | 11 | [Pytest Language Server](https://github.com/bellini666/pytest-language-server) | 126 | 🔥 Pytest Language Server |
-| 12 | [Badness Language Server](https://github.com/jolars/badness) | 122 | LaTeX language server, formatter, and linter |
+| 12 | [Badness Language Server](https://github.com/jolars/badness) | 123 | LaTeX language server, formatter, and linter |
 | 13 | [Rovo Lsp](https://github.com/Arthurdw/rovo) | 105 | Axum open API docs made simple |
-| 14 | [Fatou Language Server](https://github.com/jolars/fatou) | 80 | Fast and lean Julia language server, formatter, and linter |
-| 15 | [Npmx Language Server](https://github.com/npmx-dev/vscode-npmx) | 80 | A better browser for the npm registry |
+| 14 | [Npmx Language Server](https://github.com/npmx-dev/vscode-npmx) | 81 | A better browser for the npm registry |
+| 15 | [Fatou Language Server](https://github.com/jolars/fatou) | 80 | Fast and lean Julia language server, formatter, and linter |
 | 16 | [Min Theme](https://github.com/phibr0/zed-min-theme/) | 68 | minimal theme for the zed editor |
 | 17 | [One Dark Pro](https://github.com/MordFustang21/zed-one-dark-pro) | 60 | Zed One Dark Pro Port |
 | 18 | [Gem](https://github.com/mantou132/gem) | 56 | 💎 Build reusable custom elements and web apps on Web Components |
@@ -1811,7 +1811,7 @@ Extensions that don't fit neatly into the categories above.
 
 This directory is automatically generated from the official [Zed extensions registry](https://github.com/zed-industries/extensions). A Go program scans every registered extension, fetches its GitHub metadata, classifies it by type, and renders this page — fully automated, no manual curation.
 
-**Data freshness:** Updated daily at ~06:00 UTC via GitHub Actions. Last update: **2026-12-19**.
+**Data freshness:** Updated daily at ~06:00 UTC via GitHub Actions. Last update: **2026-12-20**.
 
 **Scope & exclusion rules:**
 - Only *dedicated* Zed extensions are listed — repositories specifically built for Zed.
