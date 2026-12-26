@@ -8,7 +8,7 @@
       "repo_url": "https://github.com/kepano/flexoki",
       "owner": "kepano",
       "repo": "flexoki",
-      "stars": 3976,
+      "stars": 3975,
       "category": "Theme",
       "dedicated": true,
       "license": "MIT",
@@ -40,13 +40,13 @@
       "repo_url": "https://github.com/clice-io/clice",
       "owner": "clice-io",
       "repo": "clice",
-      "stars": 2166,
+      "stars": 2168,
       "category": "Language",
       "dedicated": true,
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2024-07-25T04:42:24Z",
-      "pushed_at": "2026-12-25T09:28:04Z"
+      "pushed_at": "2026-12-26T08:39:52Z"
     },
     {
       "id": "civet",
@@ -81,6 +81,22 @@
       "pushed_at": "2026-12-12T13:47:08Z"
     },
     {
+      "id": "sqruff",
+      "name": "Sqruff",
+      "description": "Fast SQL formatter/linter",
+      "version": "0.2.0",
+      "repo_url": "https://github.com/quarylabs/sqruff",
+      "owner": "quarylabs",
+      "repo": "sqruff",
+      "stars": 1438,
+      "category": "Tool",
+      "dedicated": true,
+      "license": "Apache-2.0",
+      "maintained": true,
+      "created_at": "2023-02-13T19:36:25Z",
+      "pushed_at": "2026-12-25T23:35:25Z"
+    },
+    {
       "id": "bugstalker-dap",
       "name": "Bugstalker Dap",
       "description": "Rust debugger for Linux x86-64",
@@ -97,22 +113,6 @@
       "pushed_at": "2026-11-27T15:36:09Z"
     },
     {
-      "id": "sqruff",
-      "name": "Sqruff",
-      "description": "Fast SQL formatter/linter",
-      "version": "0.2.0",
-      "repo_url": "https://github.com/quarylabs/sqruff",
-      "owner": "quarylabs",
-      "repo": "sqruff",
-      "stars": 1437,
-      "category": "Tool",
-      "dedicated": true,
-      "license": "Apache-2.0",
-      "maintained": true,
-      "created_at": "2023-02-13T19:36:25Z",
-      "pushed_at": "2026-12-25T13:01:52Z"
-    },
-    {
       "id": "tombi",
       "name": "Tombi",
       "description": "TOML Formatter / Linter / Language Server",
@@ -120,13 +120,13 @@
       "repo_url": "https://github.com/tombi-toml/tombi",
       "owner": "tombi-toml",
       "repo": "tombi",
-      "stars": 1268,
+      "stars": 1272,
       "category": "Tool",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-10-08T16:28:51Z",
-      "pushed_at": "2026-12-25T01:12:14Z"
+      "pushed_at": "2026-12-26T12:47:06Z"
     },
     {
       "id": "veryl",
@@ -168,7 +168,7 @@
       "repo_url": "https://github.com/rust-glancer/rust-glancer",
       "owner": "rust-glancer",
       "repo": "rust-glancer",
-      "stars": 910,
+      "stars": 911,
       "category": "Other",
       "dedicated": true,
       "license": "Apache-2.0",
@@ -184,7 +184,7 @@
       "repo_url": "https://github.com/LalitMaganti/syntaqlite",
       "owner": "LalitMaganti",
       "repo": "syntaqlite",
-      "stars": 831,
+      "stars": 833,
       "category": "Other",
       "dedicated": true,
       "license": "Apache-2.0",
@@ -200,13 +200,13 @@
       "repo_url": "https://github.com/avifenesh/agnix",
       "owner": "avifenesh",
       "repo": "agnix",
-      "stars": 531,
+      "stars": 532,
       "category": "Tool",
       "dedicated": true,
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2026-01-30T23:54:10Z",
-      "pushed_at": "2026-12-25T01:10:51Z"
+      "pushed_at": "2026-12-26T07:27:39Z"
     },
     {
       "id": "biome",
@@ -270,7 +270,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-09-17T20:07:08Z",
-      "pushed_at": "2026-12-14T23:40:43Z"
+      "pushed_at": "2026-12-25T22:34:53Z"
     },
     {
       "id": "catppuccin-blur",
@@ -302,7 +302,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2023-08-04T19:08:33Z",
-      "pushed_at": "2026-12-25T02:46:02Z"
+      "pushed_at": "2026-12-26T05:37:05Z"
     },
     {
       "id": "catppuccin-icons",
@@ -350,7 +350,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2025-09-03T09:23:26Z",
-      "pushed_at": "2026-12-25T01:44:00Z"
+      "pushed_at": "2026-12-26T05:12:32Z"
     },
     {
       "id": "java",
@@ -376,13 +376,13 @@
       "repo_url": "https://github.com/tsrx-org/tsrx",
       "owner": "tsrx-org",
       "repo": "tsrx",
-      "stars": 229,
+      "stars": 230,
       "category": "Other",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-08-24T19:37:39Z",
-      "pushed_at": "2026-12-24T18:21:15Z"
+      "pushed_at": "2026-12-26T12:15:19Z"
     },
     {
       "id": "wakatime",
@@ -510,7 +510,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-09-12T08:17:00Z",
-      "pushed_at": "2026-12-25T10:55:32Z"
+      "pushed_at": "2026-12-26T10:09:22Z"
     },
     {
       "id": "fun-web-theme",
@@ -526,7 +526,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-09-12T08:17:00Z",
-      "pushed_at": "2026-12-25T10:55:32Z"
+      "pushed_at": "2026-12-26T10:09:22Z"
     },
     {
       "id": "csharp",
@@ -568,7 +568,7 @@
       "repo_url": "https://github.com/Aejkatappaja/cendre",
       "owner": "Aejkatappaja",
       "repo": "cendre",
-      "stars": 183,
+      "stars": 184,
       "category": "Theme",
       "dedicated": true,
       "license": "MIT",
@@ -808,14 +808,14 @@
       "repo_url": "https://github.com/slint-ui/slint",
       "owner": "slint-ui",
       "repo": "slint",
-      "stars": 25130,
+      "stars": 25141,
       "category": "Language",
       "dedicated": false,
       "license": "NOASSERTION",
       "maintained": true,
       "created_at": "2020-05-04T08:53:03Z",
       "pushed_at": "2026-12-25T07:33:24Z",
-      "growth": 76
+      "growth": 80
     },
     {
       "id": "fallow",
@@ -825,14 +825,14 @@
       "repo_url": "https://github.com/fallow-rs/fallow",
       "owner": "fallow-rs",
       "repo": "fallow",
-      "stars": 5593,
+      "stars": 5599,
       "category": "Tool",
       "dedicated": false,
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-03-17T08:40:57Z",
-      "pushed_at": "2026-12-25T13:28:27Z",
-      "growth": 50
+      "pushed_at": "2026-12-26T12:36:41Z",
+      "growth": 51
     },
     {
       "id": "flexoki-themes",
@@ -842,14 +842,14 @@
       "repo_url": "https://github.com/kepano/flexoki",
       "owner": "kepano",
       "repo": "flexoki",
-      "stars": 3976,
+      "stars": 3975,
       "category": "Theme",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
       "created_at": "2023-10-07T22:21:40Z",
       "pushed_at": "2026-03-07T20:27:36Z",
-      "growth": 23
+      "growth": 19
     },
     {
       "id": "rust-glancer",
@@ -859,31 +859,14 @@
       "repo_url": "https://github.com/rust-glancer/rust-glancer",
       "owner": "rust-glancer",
       "repo": "rust-glancer",
-      "stars": 910,
+      "stars": 911,
       "category": "Other",
       "dedicated": true,
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2026-04-29T04:59:07Z",
       "pushed_at": "2026-12-24T10:48:42Z",
-      "growth": 19
-    },
-    {
-      "id": "clice",
-      "name": "Clice",
-      "description": "A C/C++, Objective-C and CUDA language server built on Clang: crash-isolated worker processes, C++20 modules and compilation contexts out of the box, plus a CLI to index, query and refactor whole projects.",
-      "version": "0.1.2",
-      "repo_url": "https://github.com/clice-io/clice",
-      "owner": "clice-io",
-      "repo": "clice",
-      "stars": 2166,
-      "category": "Language",
-      "dedicated": true,
-      "license": "Apache-2.0",
-      "maintained": true,
-      "created_at": "2024-07-25T04:42:24Z",
-      "pushed_at": "2026-12-25T09:28:04Z",
-      "growth": 11
+      "growth": 18
     },
     {
       "id": "tombi",
@@ -893,14 +876,31 @@
       "repo_url": "https://github.com/tombi-toml/tombi",
       "owner": "tombi-toml",
       "repo": "tombi",
-      "stars": 1268,
+      "stars": 1272,
       "category": "Tool",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-10-08T16:28:51Z",
-      "pushed_at": "2026-12-25T01:12:14Z",
-      "growth": 10
+      "pushed_at": "2026-12-26T12:47:06Z",
+      "growth": 13
+    },
+    {
+      "id": "clice",
+      "name": "Clice",
+      "description": "A C/C++, Objective-C and CUDA language server built on Clang: crash-isolated worker processes, C++20 modules and compilation contexts out of the box, plus a CLI to index, query and refactor whole projects.",
+      "version": "0.1.2",
+      "repo_url": "https://github.com/clice-io/clice",
+      "owner": "clice-io",
+      "repo": "clice",
+      "stars": 2168,
+      "category": "Language",
+      "dedicated": true,
+      "license": "Apache-2.0",
+      "maintained": true,
+      "created_at": "2024-07-25T04:42:24Z",
+      "pushed_at": "2026-12-26T08:39:52Z",
+      "growth": 12
     },
     {
       "id": "agnix",
@@ -910,82 +910,31 @@
       "repo_url": "https://github.com/avifenesh/agnix",
       "owner": "avifenesh",
       "repo": "agnix",
-      "stars": 531,
+      "stars": 532,
       "category": "Tool",
       "dedicated": true,
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2026-01-30T23:54:10Z",
-      "pushed_at": "2026-12-25T01:10:51Z",
-      "growth": 7
+      "pushed_at": "2026-12-26T07:27:39Z",
+      "growth": 8
     },
     {
-      "id": "veryl",
-      "name": "Veryl",
-      "description": "Veryl: A Modern Hardware Description Language",
-      "version": "0.0.1",
-      "repo_url": "https://github.com/veryl-lang/veryl",
-      "owner": "veryl-lang",
-      "repo": "veryl",
-      "stars": 1090,
+      "id": "tsrx",
+      "name": "Tsrx",
+      "description": "TSRX language, compilers, tooling, and editor integrations",
+      "version": "0.1.7",
+      "repo_url": "https://github.com/tsrx-org/tsrx",
+      "owner": "tsrx-org",
+      "repo": "tsrx",
+      "stars": 230,
       "category": "Other",
       "dedicated": true,
-      "license": "Apache-2.0",
+      "license": "MIT",
       "maintained": true,
-      "created_at": "2022-12-08T09:01:16Z",
-      "pushed_at": "2026-12-24T10:41:45Z",
-      "growth": 5
-    },
-    {
-      "id": "discord-presence",
-      "name": "Discord Presence",
-      "description": "extension for zed that adds support for discord rich presence using lsp",
-      "version": "0.2.4",
-      "repo_url": "https://github.com/xhyrom/zed-discord-presence",
-      "owner": "xhyrom",
-      "repo": "zed-discord-presence",
-      "stars": 497,
-      "category": "Language",
-      "dedicated": true,
-      "license": "GPL-3.0",
-      "maintained": true,
-      "created_at": "2024-07-18T22:06:38Z",
-      "pushed_at": "2026-12-21T21:33:40Z",
+      "created_at": "2026-08-24T19:37:39Z",
+      "pushed_at": "2026-12-26T12:15:19Z",
       "growth": 4
-    },
-    {
-      "id": "catppuccin",
-      "name": "Catppuccin",
-      "description": "🦀 Soothing pastel theme for Zed",
-      "version": "0.2.27",
-      "repo_url": "https://github.com/catppuccin/zed",
-      "owner": "catppuccin",
-      "repo": "zed",
-      "stars": 941,
-      "category": "Theme",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2024-02-03T02:54:47Z",
-      "pushed_at": "2026-09-18T17:47:25Z",
-      "growth": 3
-    },
-    {
-      "id": "catppuccin-icons",
-      "name": "Catppuccin Icons",
-      "description": "🦊 Soothing pastel icons for Zed",
-      "version": "1.24.0",
-      "repo_url": "https://github.com/catppuccin/zed-icons",
-      "owner": "catppuccin",
-      "repo": "zed-icons",
-      "stars": 318,
-      "category": "Theme",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2025-01-31T04:34:39Z",
-      "pushed_at": "2026-09-18T19:32:44Z",
-      "growth": 3
     },
     {
       "id": "lisette",
@@ -1002,23 +951,6 @@
       "maintained": true,
       "created_at": "2026-03-21T14:02:38Z",
       "pushed_at": "2026-12-12T13:47:08Z",
-      "growth": 3
-    },
-    {
-      "id": "tsrx",
-      "name": "Tsrx",
-      "description": "TSRX language, compilers, tooling, and editor integrations",
-      "version": "0.1.7",
-      "repo_url": "https://github.com/tsrx-org/tsrx",
-      "owner": "tsrx-org",
-      "repo": "tsrx",
-      "stars": 229,
-      "category": "Other",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2026-08-24T19:37:39Z",
-      "pushed_at": "2026-12-24T18:21:15Z",
       "growth": 3
     },
     {
@@ -1039,37 +971,20 @@
       "growth": 2
     },
     {
-      "id": "badness-language-server",
-      "name": "Badness Language Server",
-      "description": "LaTeX language server, formatter, and linter",
-      "version": "0.1.0",
-      "repo_url": "https://github.com/jolars/badness",
-      "owner": "jolars",
-      "repo": "badness",
-      "stars": 124,
+      "id": "bloc",
+      "name": "Bloc",
+      "description": "A predictable state management library for Dart",
+      "version": "0.1.1",
+      "repo_url": "https://github.com/felangel/bloc",
+      "owner": "felangel",
+      "repo": "bloc",
+      "stars": 12496,
       "category": "Other",
-      "dedicated": true,
+      "dedicated": false,
       "license": "MIT",
       "maintained": true,
-      "created_at": "2026-06-07T21:25:46Z",
-      "pushed_at": "2026-12-24T09:38:05Z",
-      "growth": 2
-    },
-    {
-      "id": "bugstalker-dap",
-      "name": "Bugstalker Dap",
-      "description": "Rust debugger for Linux x86-64",
-      "version": "0.1.0",
-      "repo_url": "https://github.com/godzie44/BugStalker",
-      "owner": "godzie44",
-      "repo": "BugStalker",
-      "stars": 1437,
-      "category": "Other",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2022-12-19T13:02:37Z",
-      "pushed_at": "2026-11-27T15:36:09Z",
+      "created_at": "2018-10-07T19:32:59Z",
+      "pushed_at": "2026-12-24T08:27:01Z",
       "growth": 2
     },
     {
@@ -1090,20 +1005,71 @@
       "growth": 2
     },
     {
-      "id": "git-firefly",
-      "name": "Git Firefly",
-      "description": "Provides Git Syntax Highlighting",
-      "version": "0.1.9",
-      "repo_url": "https://github.com/d1y/git_firefly",
-      "owner": "d1y",
-      "repo": "git_firefly",
-      "stars": 163,
+      "id": "catppuccin",
+      "name": "Catppuccin",
+      "description": "🦀 Soothing pastel theme for Zed",
+      "version": "0.2.27",
+      "repo_url": "https://github.com/catppuccin/zed",
+      "owner": "catppuccin",
+      "repo": "zed",
+      "stars": 941,
+      "category": "Theme",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2024-02-03T02:54:47Z",
+      "pushed_at": "2026-09-18T17:47:25Z",
+      "growth": 2
+    },
+    {
+      "id": "catppuccin-icons",
+      "name": "Catppuccin Icons",
+      "description": "🦊 Soothing pastel icons for Zed",
+      "version": "1.24.0",
+      "repo_url": "https://github.com/catppuccin/zed-icons",
+      "owner": "catppuccin",
+      "repo": "zed-icons",
+      "stars": 318,
+      "category": "Theme",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2025-01-31T04:34:39Z",
+      "pushed_at": "2026-09-18T19:32:44Z",
+      "growth": 2
+    },
+    {
+      "id": "cendre-theme",
+      "name": "Cendre Theme",
+      "description": "A dark colorscheme for Neovim. One wood fire, taken apart: five pigments, none of them chosen.",
+      "version": "0.1.0",
+      "repo_url": "https://github.com/Aejkatappaja/cendre",
+      "owner": "Aejkatappaja",
+      "repo": "cendre",
+      "stars": 184,
+      "category": "Theme",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2026-07-30T20:27:59Z",
+      "pushed_at": "2026-09-23T22:00:51Z",
+      "growth": 2
+    },
+    {
+      "id": "discord-presence",
+      "name": "Discord Presence",
+      "description": "extension for zed that adds support for discord rich presence using lsp",
+      "version": "0.2.4",
+      "repo_url": "https://github.com/xhyrom/zed-discord-presence",
+      "owner": "xhyrom",
+      "repo": "zed-discord-presence",
+      "stars": 497,
       "category": "Language",
       "dedicated": true,
-      "license": "Apache-2.0",
+      "license": "GPL-3.0",
       "maintained": true,
-      "created_at": "2024-02-19T14:56:35Z",
-      "pushed_at": "2026-07-28T23:40:00Z",
+      "created_at": "2024-07-18T22:06:38Z",
+      "pushed_at": "2026-12-21T21:33:40Z",
       "growth": 2
     },
     {
@@ -1124,6 +1090,23 @@
       "growth": 2
     },
     {
+      "id": "lean4",
+      "name": "Lean 4",
+      "description": "Lean 4 support for Zed, with proof goals, Unicode input, diagnostics, and snippets.",
+      "version": "0.4.0",
+      "repo_url": "https://github.com/blackbird314/zed-lean4",
+      "owner": "blackbird314",
+      "repo": "zed-lean4",
+      "stars": 75,
+      "category": "Language",
+      "dedicated": true,
+      "license": "Apache-2.0",
+      "maintained": true,
+      "created_at": "2025-04-18T13:34:52Z",
+      "pushed_at": "2026-12-01T05:51:33Z",
+      "growth": 2
+    },
+    {
       "id": "lini",
       "name": "Lini",
       "description": "One small language for every figure from plain text — diagrams, charts, sequences, mindmaps, trees, ER schemas, schematics, floor plans and dimensioned technical drawings — compiled to clean, themeable SVG",
@@ -1138,6 +1121,23 @@
       "maintained": true,
       "created_at": "2026-06-13T20:41:54Z",
       "pushed_at": "2026-12-11T19:49:18Z",
+      "growth": 2
+    },
+    {
+      "id": "panache-language-server",
+      "name": "Panache Language Server",
+      "description": "Language server, formatter, and linter for Quarto and other Markdown flavors",
+      "version": "2.36.1",
+      "repo_url": "https://github.com/jolars/panache",
+      "owner": "jolars",
+      "repo": "panache",
+      "stars": 258,
+      "category": "Tool",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2025-09-03T09:23:26Z",
+      "pushed_at": "2026-12-26T05:12:32Z",
       "growth": 2
     }
   ],
@@ -1198,13 +1198,13 @@
       "repo_url": "https://github.com/quarylabs/sqruff",
       "owner": "quarylabs",
       "repo": "sqruff",
-      "stars": 1437,
+      "stars": 1438,
       "category": "Tool",
       "dedicated": true,
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2023-02-13T19:36:25Z",
-      "pushed_at": "2026-12-25T13:01:52Z"
+      "pushed_at": "2026-12-25T23:35:25Z"
     }
   ],
   "Themes": [
@@ -1216,7 +1216,7 @@
       "repo_url": "https://github.com/kepano/flexoki",
       "owner": "kepano",
       "repo": "flexoki",
-      "stars": 3976,
+      "stars": 3975,
       "category": "Theme",
       "dedicated": true,
       "license": "MIT",
@@ -1312,7 +1312,7 @@
       "repo_url": "https://github.com/Aejkatappaja/cendre",
       "owner": "Aejkatappaja",
       "repo": "cendre",
-      "stars": 183,
+      "stars": 184,
       "category": "Theme",
       "dedicated": true,
       "license": "MIT",
@@ -1413,7 +1413,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-02-22T02:32:46Z",
-      "pushed_at": "2026-12-25T08:12:36Z"
+      "pushed_at": "2026-12-26T07:52:06Z"
     },
     {
       "id": "material-icon-theme",
@@ -3119,6 +3119,21 @@
       "pushed_at": "2026-10-26T10:25:10Z"
     },
     {
+      "id": "gruber-darker",
+      "name": "Gruber Darker",
+      "description": "A port of Rexim's amazing Gruber Darker theme from emacs to Zed. Available for download in the Zed code editor.",
+      "version": "0.0.8",
+      "repo_url": "https://github.com/th0jensen/gruber-darker.zed",
+      "owner": "th0jensen",
+      "repo": "gruber-darker.zed",
+      "stars": 9,
+      "category": "Theme",
+      "dedicated": true,
+      "maintained": false,
+      "created_at": "2024-04-29T11:09:22Z",
+      "pushed_at": "2025-03-09T18:11:19Z"
+    },
+    {
       "id": "indigo",
       "name": "Indigo Theme",
       "description": "// Theme for the Zed Editor - 50k downloads",
@@ -3293,21 +3308,6 @@
       "maintained": true,
       "created_at": "2026-08-09T02:44:27Z",
       "pushed_at": "2026-12-21T06:20:36Z"
-    },
-    {
-      "id": "gruber-darker",
-      "name": "Gruber Darker",
-      "description": "A port of Rexim's amazing Gruber Darker theme from emacs to Zed. Available for download in the Zed code editor.",
-      "version": "0.0.8",
-      "repo_url": "https://github.com/th0jensen/gruber-darker.zed",
-      "owner": "th0jensen",
-      "repo": "gruber-darker.zed",
-      "stars": 8,
-      "category": "Theme",
-      "dedicated": true,
-      "maintained": false,
-      "created_at": "2024-04-29T11:09:22Z",
-      "pushed_at": "2025-03-09T18:11:19Z"
     },
     {
       "id": "jubby-theme",
@@ -6467,7 +6467,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-10-22T16:37:35Z",
-      "pushed_at": "2026-12-24T10:18:24Z"
+      "pushed_at": "2026-12-25T18:06:23Z"
     },
     {
       "id": "naysayer-theme",
@@ -6816,22 +6816,6 @@
       "maintained": true,
       "created_at": "2025-12-01T08:01:18Z",
       "pushed_at": "2026-01-10T22:48:17Z"
-    },
-    {
-      "id": "zord-theme",
-      "name": "Zord Theme",
-      "description": "A modern and minimalistic dark theme for the Zed editor, focused on visual comfort, balanced contrast, and a color palette inspired by Dracula, with its own strong identity.",
-      "version": "1.0.0",
-      "repo_url": "https://github.com/diogopereiradev/zord-theme",
-      "owner": "diogopereiradev",
-      "repo": "zord-theme",
-      "stars": 2,
-      "category": "Theme",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2026-01-27T15:40:13Z",
-      "pushed_at": "2026-02-24T17:37:56Z"
     },
     {
       "id": "0xtz",
@@ -8732,6 +8716,22 @@
       "pushed_at": "2026-02-08T15:21:53Z"
     },
     {
+      "id": "zord-theme",
+      "name": "Zord Theme",
+      "description": "A modern and minimalistic dark theme for the Zed editor, focused on visual comfort, balanced contrast, and a color palette inspired by Dracula, with its own strong identity.",
+      "version": "1.0.0",
+      "repo_url": "https://github.com/diogopereiradev/zord-theme",
+      "owner": "diogopereiradev",
+      "repo": "zord-theme",
+      "stars": 1,
+      "category": "Theme",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2026-01-27T15:40:13Z",
+      "pushed_at": "2026-02-24T17:37:56Z"
+    },
+    {
       "id": "0-protan-prism-theme",
       "name": "0 Protan Prism",
       "description": "A dark and light Zed theme family designed for strong protan color vision.",
@@ -8823,7 +8823,7 @@
       "category": "Theme",
       "dedicated": true,
       "license": "MIT",
-      "maintained": true,
+      "maintained": false,
       "created_at": "2025-12-26T10:09:17Z",
       "pushed_at": "2025-12-26T10:11:47Z"
     },
@@ -11967,7 +11967,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-09-30T20:56:29Z",
-      "pushed_at": "2026-12-12T11:41:20Z"
+      "pushed_at": "2026-12-25T18:14:52Z"
     },
     {
       "id": "serendipity-icons",
@@ -12888,13 +12888,13 @@
       "repo_url": "https://github.com/clice-io/clice",
       "owner": "clice-io",
       "repo": "clice",
-      "stars": 2166,
+      "stars": 2168,
       "category": "Language",
       "dedicated": true,
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2024-07-25T04:42:24Z",
-      "pushed_at": "2026-12-25T09:28:04Z"
+      "pushed_at": "2026-12-26T08:39:52Z"
     },
     {
       "id": "lisette",
@@ -12958,7 +12958,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-09-17T20:07:08Z",
-      "pushed_at": "2026-12-14T23:40:43Z"
+      "pushed_at": "2026-12-25T22:34:53Z"
     },
     {
       "id": "tsgo",
@@ -13086,7 +13086,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-09-12T08:17:00Z",
-      "pushed_at": "2026-12-25T10:55:32Z"
+      "pushed_at": "2026-12-26T10:09:22Z"
     },
     {
       "id": "fun-web-theme",
@@ -13102,7 +13102,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-09-12T08:17:00Z",
-      "pushed_at": "2026-12-25T10:55:32Z"
+      "pushed_at": "2026-12-26T10:09:22Z"
     },
     {
       "id": "csharp",
@@ -13447,7 +13447,7 @@
       "repo_url": "https://github.com/blackbird314/zed-lean4",
       "owner": "blackbird314",
       "repo": "zed-lean4",
-      "stars": 74,
+      "stars": 75,
       "category": "Language",
       "dedicated": true,
       "license": "Apache-2.0",
@@ -13840,22 +13840,6 @@
       "pushed_at": "2026-12-20T14:51:34Z"
     },
     {
-      "id": "deputy",
-      "name": "Deputy",
-      "description": "A lightweight language server for your dependencies",
-      "version": "1.0.1",
-      "repo_url": "https://github.com/filiptibell/deputy",
-      "owner": "filiptibell",
-      "repo": "deputy",
-      "stars": 45,
-      "category": "Language",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2023-08-28T02:49:39Z",
-      "pushed_at": "2026-05-24T17:08:18Z"
-    },
-    {
       "id": "django",
       "name": "Django",
       "description": "A Django extension for Zed",
@@ -13886,6 +13870,22 @@
       "maintained": true,
       "created_at": "2024-05-21T19:01:40Z",
       "pushed_at": "2026-12-20T19:21:35Z"
+    },
+    {
+      "id": "deputy",
+      "name": "Deputy",
+      "description": "A lightweight language server for your dependencies",
+      "version": "1.0.1",
+      "repo_url": "https://github.com/filiptibell/deputy",
+      "owner": "filiptibell",
+      "repo": "deputy",
+      "stars": 44,
+      "category": "Language",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2023-08-28T02:49:39Z",
+      "pushed_at": "2026-05-24T17:08:18Z"
     },
     {
       "id": "org",
@@ -14010,7 +14010,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-01-18T13:34:20Z",
-      "pushed_at": "2026-01-31T18:08:40Z"
+      "pushed_at": "2026-12-25T23:08:27Z"
     },
     {
       "id": "nu",
@@ -14045,22 +14045,6 @@
       "pushed_at": "2026-03-01T22:28:01Z"
     },
     {
-      "id": "deno",
-      "name": "Deno",
-      "description": "Deno support",
-      "version": "0.1.2",
-      "repo_url": "https://github.com/zed-extensions/deno",
-      "owner": "zed-extensions",
-      "repo": "deno",
-      "stars": 37,
-      "category": "Language",
-      "dedicated": true,
-      "license": "Apache-2.0",
-      "maintained": true,
-      "created_at": "2025-03-05T15:09:41Z",
-      "pushed_at": "2026-07-02T12:34:39Z"
-    },
-    {
       "id": "ty",
       "name": "Ty",
       "description": "An extremely fast Python type checker and language server, written in Rust.",
@@ -14091,7 +14075,23 @@
       "license": "AGPL-3.0",
       "maintained": true,
       "created_at": "2026-05-22T20:32:33Z",
-      "pushed_at": "2026-12-20T07:50:12Z"
+      "pushed_at": "2026-12-25T22:52:30Z"
+    },
+    {
+      "id": "deno",
+      "name": "Deno",
+      "description": "Deno support",
+      "version": "0.1.2",
+      "repo_url": "https://github.com/zed-extensions/deno",
+      "owner": "zed-extensions",
+      "repo": "deno",
+      "stars": 36,
+      "category": "Language",
+      "dedicated": true,
+      "license": "Apache-2.0",
+      "maintained": true,
+      "created_at": "2025-03-05T15:09:41Z",
+      "pushed_at": "2026-07-02T12:34:39Z"
     },
     {
       "id": "gotmpl",
@@ -14366,6 +14366,22 @@
       "pushed_at": "2026-04-16T23:40:11Z"
     },
     {
+      "id": "qml",
+      "name": "QML",
+      "description": "QML language support for Zed",
+      "version": "0.0.4",
+      "repo_url": "https://github.com/lkroll/zed-qml",
+      "owner": "lkroll",
+      "repo": "zed-qml",
+      "stars": 26,
+      "category": "Language",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2024-06-23T17:46:04Z",
+      "pushed_at": "2026-07-18T11:56:09Z"
+    },
+    {
       "id": "asciidoc",
       "name": "AsciiDoc",
       "description": "Zed support for AsciiDoc syntax",
@@ -14475,22 +14491,6 @@
       "maintained": false,
       "created_at": "2024-08-07T20:38:27Z",
       "pushed_at": "2024-08-08T23:05:15Z"
-    },
-    {
-      "id": "qml",
-      "name": "QML",
-      "description": "QML language support for Zed",
-      "version": "0.0.4",
-      "repo_url": "https://github.com/lkroll/zed-qml",
-      "owner": "lkroll",
-      "repo": "zed-qml",
-      "stars": 25,
-      "category": "Language",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2024-06-23T17:46:04Z",
-      "pushed_at": "2026-07-18T11:56:09Z"
     },
     {
       "id": "c3",
@@ -14842,7 +14842,7 @@
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2026-10-09T03:28:39Z",
-      "pushed_at": "2026-12-25T12:29:19Z"
+      "pushed_at": "2026-12-26T11:03:38Z"
     },
     {
       "id": "d",
@@ -15512,6 +15512,22 @@
       "pushed_at": "2025-06-17T12:26:29Z"
     },
     {
+      "id": "hackatime",
+      "name": "hackatime",
+      "description": "a fork of the zed wakatime plugin with enhanced time tracking and better wakatime spec compliance",
+      "version": "0.4.0",
+      "repo_url": "https://github.com/espcaa/zed-hackatime",
+      "owner": "espcaa",
+      "repo": "zed-hackatime",
+      "stars": 10,
+      "category": "Language",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2025-12-27T23:44:38Z",
+      "pushed_at": "2026-11-21T09:11:22Z"
+    },
+    {
       "id": "hyprlang",
       "name": "Hyprlang",
       "description": "A Zed extension to add hyprlang syntax highlighting and language server support",
@@ -15606,22 +15622,6 @@
       "maintained": true,
       "created_at": "2026-03-19T01:49:24Z",
       "pushed_at": "2026-11-27T18:12:41Z"
-    },
-    {
-      "id": "hackatime",
-      "name": "hackatime",
-      "description": "a fork of the zed wakatime plugin with enhanced time tracking and better wakatime spec compliance",
-      "version": "0.4.0",
-      "repo_url": "https://github.com/espcaa/zed-hackatime",
-      "owner": "espcaa",
-      "repo": "zed-hackatime",
-      "stars": 9,
-      "category": "Language",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2025-12-27T23:44:38Z",
-      "pushed_at": "2026-11-21T09:11:22Z"
     },
     {
       "id": "matlab",
@@ -16087,22 +16087,6 @@
       "pushed_at": "2026-06-07T22:08:48Z"
     },
     {
-      "id": "sml",
-      "name": "Standard ML",
-      "description": "Standard ML language support extension for the Zed text editor.",
-      "version": "0.2.0",
-      "repo_url": "https://github.com/omarjatoi/zed-sml",
-      "owner": "omarjatoi",
-      "repo": "zed-sml",
-      "stars": 7,
-      "category": "Language",
-      "dedicated": true,
-      "license": "Apache-2.0",
-      "maintained": true,
-      "created_at": "2024-08-31T14:08:10Z",
-      "pushed_at": "2026-04-05T15:44:55Z"
-    },
-    {
       "id": "todotxt",
       "name": "Todotxt",
       "description": "Todo.txt support for Zed",
@@ -16423,6 +16407,22 @@
       "pushed_at": "2026-12-24T03:18:18Z"
     },
     {
+      "id": "sml",
+      "name": "Standard ML",
+      "description": "Standard ML language support extension for the Zed text editor.",
+      "version": "0.2.0",
+      "repo_url": "https://github.com/omarjatoi/zed-sml",
+      "owner": "omarjatoi",
+      "repo": "zed-sml",
+      "stars": 6,
+      "category": "Language",
+      "dedicated": true,
+      "license": "Apache-2.0",
+      "maintained": true,
+      "created_at": "2024-08-31T14:08:10Z",
+      "pushed_at": "2026-04-05T15:44:55Z"
+    },
+    {
       "id": "snakemake",
       "name": "Snakemake",
       "description": "A Zed extension for snakemake",
@@ -16706,6 +16706,22 @@
       "maintained": true,
       "created_at": "2024-08-02T20:53:15Z",
       "pushed_at": "2026-12-06T10:38:21Z"
+    },
+    {
+      "id": "rhai",
+      "name": "rhai",
+      "description": "Rhai language support for the Zed editor",
+      "version": "0.0.2",
+      "repo_url": "https://github.com/elkowar/zed-rhai",
+      "owner": "elkowar",
+      "repo": "zed-rhai",
+      "stars": 5,
+      "category": "Language",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2024-12-16T16:55:58Z",
+      "pushed_at": "2026-07-16T10:25:30Z"
     },
     {
       "id": "ron",
@@ -17084,7 +17100,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-03-07T09:03:07Z",
-      "pushed_at": "2026-12-19T01:22:40Z"
+      "pushed_at": "2026-12-26T01:22:18Z"
     },
     {
       "id": "opentofu",
@@ -17103,6 +17119,22 @@
       "pushed_at": "2026-07-21T12:31:36Z"
     },
     {
+      "id": "platformio",
+      "name": "PlatformIO",
+      "description": "Syntax highlighting for PlatformIO configuration files in Zed",
+      "version": "0.0.2",
+      "repo_url": "https://github.com/weirdo-adam/zed-platformio",
+      "owner": "weirdo-adam",
+      "repo": "zed-platformio",
+      "stars": 4,
+      "category": "Language",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2025-08-19T09:44:37Z",
+      "pushed_at": "2026-09-18T09:43:02Z"
+    },
+    {
       "id": "quarkdown",
       "name": "Quarkdown",
       "description": "Quarkdown support for Zed IDE",
@@ -17117,22 +17149,6 @@
       "maintained": true,
       "created_at": "2026-04-30T16:35:43Z",
       "pushed_at": "2026-08-22T19:53:17Z"
-    },
-    {
-      "id": "rhai",
-      "name": "rhai",
-      "description": "Rhai language support for the Zed editor",
-      "version": "0.0.2",
-      "repo_url": "https://github.com/elkowar/zed-rhai",
-      "owner": "elkowar",
-      "repo": "zed-rhai",
-      "stars": 4,
-      "category": "Language",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2024-12-16T16:55:58Z",
-      "pushed_at": "2026-07-16T10:25:30Z"
     },
     {
       "id": "robot-framework",
@@ -17582,22 +17598,6 @@
       "pushed_at": "2025-11-18T03:01:14Z"
     },
     {
-      "id": "platformio",
-      "name": "PlatformIO",
-      "description": "Syntax highlighting for PlatformIO configuration files in Zed",
-      "version": "0.0.2",
-      "repo_url": "https://github.com/weirdo-adam/zed-platformio",
-      "owner": "weirdo-adam",
-      "repo": "zed-platformio",
-      "stars": 3,
-      "category": "Language",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2025-08-19T09:44:37Z",
-      "pushed_at": "2026-09-18T09:43:02Z"
-    },
-    {
       "id": "playdate",
       "name": "Playdate",
       "description": "Zed Extension for Playdate Development",
@@ -17944,9 +17944,9 @@
       "category": "Language",
       "dedicated": true,
       "license": "MIT",
-      "maintained": false,
+      "maintained": true,
       "created_at": "2024-05-29T12:49:32Z",
-      "pushed_at": "2024-05-29T13:36:02Z"
+      "pushed_at": "2026-12-25T22:49:23Z"
     },
     {
       "id": "hare",
@@ -18615,7 +18615,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-06-01T12:22:18Z",
-      "pushed_at": "2026-12-24T15:27:53Z"
+      "pushed_at": "2026-12-25T14:19:40Z"
     },
     {
       "id": "cfengine",
@@ -21263,13 +21263,13 @@
       "repo_url": "https://github.com/quarylabs/sqruff",
       "owner": "quarylabs",
       "repo": "sqruff",
-      "stars": 1437,
+      "stars": 1438,
       "category": "Tool",
       "dedicated": true,
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2023-02-13T19:36:25Z",
-      "pushed_at": "2026-12-25T13:01:52Z"
+      "pushed_at": "2026-12-25T23:35:25Z"
     },
     {
       "id": "tombi",
@@ -21279,13 +21279,13 @@
       "repo_url": "https://github.com/tombi-toml/tombi",
       "owner": "tombi-toml",
       "repo": "tombi",
-      "stars": 1268,
+      "stars": 1272,
       "category": "Tool",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
       "created_at": "2024-10-08T16:28:51Z",
-      "pushed_at": "2026-12-25T01:12:14Z"
+      "pushed_at": "2026-12-26T12:47:06Z"
     },
     {
       "id": "agnix",
@@ -21295,13 +21295,13 @@
       "repo_url": "https://github.com/avifenesh/agnix",
       "owner": "avifenesh",
       "repo": "agnix",
-      "stars": 531,
+      "stars": 532,
       "category": "Tool",
       "dedicated": true,
       "license": "Apache-2.0",
       "maintained": true,
       "created_at": "2026-01-30T23:54:10Z",
-      "pushed_at": "2026-12-25T01:10:51Z"
+      "pushed_at": "2026-12-26T07:27:39Z"
     },
     {
       "id": "csskit-lsp",
@@ -21317,7 +21317,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2023-08-04T19:08:33Z",
-      "pushed_at": "2026-12-25T02:46:02Z"
+      "pushed_at": "2026-12-26T05:37:05Z"
     },
     {
       "id": "panache-language-server",
@@ -21333,7 +21333,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2025-09-03T09:23:26Z",
-      "pushed_at": "2026-12-25T01:44:00Z"
+      "pushed_at": "2026-12-26T05:12:32Z"
     },
     {
       "id": "postgres-context-server",
@@ -21538,7 +21538,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-03-29T19:12:38Z",
-      "pushed_at": "2026-12-25T11:14:33Z"
+      "pushed_at": "2026-12-26T06:05:14Z"
     },
     {
       "id": "depsy-lsp",
@@ -22174,7 +22174,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-05-03T17:39:17Z",
-      "pushed_at": "2026-12-19T08:17:42Z"
+      "pushed_at": "2026-12-25T20:08:42Z"
     },
     {
       "id": "i18n-lens-language-server",
@@ -22207,22 +22207,6 @@
       "maintained": true,
       "created_at": "2025-05-31T20:16:24Z",
       "pushed_at": "2026-12-24T13:52:07Z"
-    },
-    {
-      "id": "mcp-server-memory",
-      "name": "Memory MCP Server",
-      "description": "Memory MCP server for the Zed editor 🧠",
-      "version": "0.1.0",
-      "repo_url": "https://github.com/robin-afro/zed-mcp-memory",
-      "owner": "robin-afro",
-      "repo": "zed-mcp-memory",
-      "stars": 6,
-      "category": "Tool",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2026-03-08T12:59:01Z",
-      "pushed_at": "2026-03-08T13:13:11Z"
     },
     {
       "id": "mcp-server-shopify-dev",
@@ -22348,6 +22332,22 @@
       "maintained": false,
       "created_at": "2024-12-02T04:49:17Z",
       "pushed_at": "2025-01-21T20:54:06Z"
+    },
+    {
+      "id": "mcp-server-memory",
+      "name": "Memory MCP Server",
+      "description": "Memory MCP server for the Zed editor 🧠",
+      "version": "0.1.0",
+      "repo_url": "https://github.com/robin-afro/zed-mcp-memory",
+      "owner": "robin-afro",
+      "repo": "zed-mcp-memory",
+      "stars": 5,
+      "category": "Tool",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2026-03-08T12:59:01Z",
+      "pushed_at": "2026-03-08T13:13:11Z"
     },
     {
       "id": "mcp-server-mui",
@@ -22587,7 +22587,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-01-18T17:55:18Z",
-      "pushed_at": "2026-12-08T20:19:09Z"
+      "pushed_at": "2026-12-26T11:20:00Z"
     },
     {
       "id": "serena-context-server",
@@ -22923,7 +22923,7 @@
       "license": "NOASSERTION",
       "maintained": true,
       "created_at": "2025-09-22T14:46:13Z",
-      "pushed_at": "2026-11-27T10:54:55Z"
+      "pushed_at": "2026-12-25T22:27:51Z"
     },
     {
       "id": "psalm",
@@ -23354,7 +23354,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-02-14T20:28:41Z",
-      "pushed_at": "2026-12-24T13:42:49Z"
+      "pushed_at": "2026-12-25T13:45:44Z"
     },
     {
       "id": "md-image-path-lsp",
@@ -23542,7 +23542,7 @@
       "repo_url": "https://github.com/rust-glancer/rust-glancer",
       "owner": "rust-glancer",
       "repo": "rust-glancer",
-      "stars": 910,
+      "stars": 911,
       "category": "Other",
       "dedicated": true,
       "license": "Apache-2.0",
@@ -23558,7 +23558,7 @@
       "repo_url": "https://github.com/LalitMaganti/syntaqlite",
       "owner": "LalitMaganti",
       "repo": "syntaqlite",
-      "stars": 831,
+      "stars": 833,
       "category": "Other",
       "dedicated": true,
       "license": "Apache-2.0",
@@ -23590,13 +23590,13 @@
       "repo_url": "https://github.com/tsrx-org/tsrx",
       "owner": "tsrx-org",
       "repo": "tsrx",
-      "stars": 229,
+      "stars": 230,
       "category": "Other",
       "dedicated": true,
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-08-24T19:37:39Z",
-      "pushed_at": "2026-12-24T18:21:15Z"
+      "pushed_at": "2026-12-26T12:15:19Z"
     },
     {
       "id": "jarl",
@@ -23660,7 +23660,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2025-11-14T17:48:08Z",
-      "pushed_at": "2026-12-19T10:54:32Z"
+      "pushed_at": "2026-12-26T12:24:01Z"
     },
     {
       "id": "badness-language-server",
@@ -23676,7 +23676,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-06-07T21:25:46Z",
-      "pushed_at": "2026-12-24T09:38:05Z"
+      "pushed_at": "2026-12-26T11:38:16Z"
     },
     {
       "id": "rovo-lsp",
@@ -23724,7 +23724,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-06-16T07:23:23Z",
-      "pushed_at": "2026-12-25T13:03:08Z"
+      "pushed_at": "2026-12-26T09:39:52Z"
     },
     {
       "id": "min-theme",
@@ -23772,7 +23772,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2019-06-30T10:34:46Z",
-      "pushed_at": "2026-12-25T10:59:06Z"
+      "pushed_at": "2026-12-26T02:12:10Z"
     },
     {
       "id": "react-typescript-snippets",
@@ -24317,22 +24317,6 @@
       "pushed_at": "2025-07-20T05:14:16Z"
     },
     {
-      "id": "unity-snippets",
-      "name": "Unity Snippets",
-      "description": "All snippets you need for Unity development in Zed",
-      "version": "0.0.1",
-      "repo_url": "https://github.com/Abdallah-Alwarawreh/unity-zed-snippets",
-      "owner": "Abdallah-Alwarawreh",
-      "repo": "unity-zed-snippets",
-      "stars": 11,
-      "category": "Other",
-      "dedicated": true,
-      "license": "MIT",
-      "maintained": true,
-      "created_at": "2025-12-27T12:39:15Z",
-      "pushed_at": "2025-12-27T12:40:00Z"
-    },
-    {
       "id": "tokyo-maple-theme",
       "name": "Tokyo Maple Theme",
       "description": "A dark theme for VSCode and Zed, modified based on the Tokyo Night theme, combining Maple's color style with One Dark Pro's coloring ideas.",
@@ -24347,6 +24331,22 @@
       "maintained": true,
       "created_at": "2025-08-08T18:33:08Z",
       "pushed_at": "2026-05-03T18:31:30Z"
+    },
+    {
+      "id": "unity-snippets",
+      "name": "Unity Snippets",
+      "description": "All snippets you need for Unity development in Zed",
+      "version": "0.0.1",
+      "repo_url": "https://github.com/Abdallah-Alwarawreh/unity-zed-snippets",
+      "owner": "Abdallah-Alwarawreh",
+      "repo": "unity-zed-snippets",
+      "stars": 10,
+      "category": "Other",
+      "dedicated": true,
+      "license": "MIT",
+      "maintained": true,
+      "created_at": "2025-12-27T12:39:15Z",
+      "pushed_at": "2025-12-27T12:40:00Z"
     },
     {
       "id": "nextjs-react-snippets",
@@ -25113,7 +25113,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-08-06T17:56:21Z",
-      "pushed_at": "2026-12-20T16:49:45Z"
+      "pushed_at": "2026-12-25T18:42:39Z"
     },
     {
       "id": "turbo-log-snippets",
@@ -26279,7 +26279,7 @@
       "license": "MIT",
       "maintained": true,
       "created_at": "2026-04-15T13:33:10Z",
-      "pushed_at": "2026-12-20T17:48:07Z"
+      "pushed_at": "2026-12-25T20:24:37Z"
     },
     {
       "id": "riverpod-dart-flutter-snippets",
@@ -26443,5 +26443,5 @@
     }
   ],
   "TotalCount": 1583,
-  "UpdatedAt": "2026-12-25"
+  "UpdatedAt": "2026-12-26"
 }
