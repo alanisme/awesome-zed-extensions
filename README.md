@@ -16,7 +16,7 @@
 </p>
 
 <p>
-  <sub>Fully automated · Data sourced from the <a href="https://github.com/zed-industries/extensions">official Zed extension registry</a> · Last update: <strong>2026-12-30</strong></sub>
+  <sub>Fully automated · Data sourced from the <a href="https://github.com/zed-industries/extensions">official Zed extension registry</a> · Last update: <strong>2026-12-31</strong></sub>
 </p>
 
 </div>
@@ -65,11 +65,11 @@ The most popular Zed extensions ranked by GitHub stars.
 | 8 | [Tombi](https://github.com/tombi-toml/tombi) | 1.3k | 🔧 Tool | Active | TOML Formatter / Linter / Language Server |
 | 9 | [Veryl](https://github.com/veryl-lang/veryl) | 1.1k | 📦 Other | Active | Veryl: A Modern Hardware Description Language |
 | 10 | [Catppuccin](https://github.com/catppuccin/zed) | 941 | 🎨 Theme | Active | 🦀 Soothing pastel theme for Zed |
-| 11 | [Rust Glancer](https://github.com/rust-glancer/rust-glancer) | 929 | 📦 Other | Active | Lightweight Rust LSP optimized for low memory usage |
+| 11 | [Rust Glancer](https://github.com/rust-glancer/rust-glancer) | 930 | 📦 Other | Active | Lightweight Rust LSP optimized for low memory usage |
 | 12 | [Syntaqlite Lsp](https://github.com/LalitMaganti/syntaqlite) | 835 | 📦 Other | Active | A fast parser, formatter, static analyzer, and language server for SQLite SQL. |
-| 13 | [Agnix](https://github.com/avifenesh/agnix) | 536 | 🔧 Tool | Active | The missing linter and lsp for AI coding assistants. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP. Plugin for ... |
+| 13 | [Agnix](https://github.com/avifenesh/agnix) | 537 | 🔧 Tool | Active | The missing linter and lsp for AI coding assistants. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP. Plugin for ... |
 | 14 | [Biome](https://github.com/biomejs/biome-zed) | 514 | 🌐 Language | Active | Biome extension for Zed |
-| 15 | [Discord Presence](https://github.com/xhyrom/zed-discord-presence) | 500 | 🌐 Language | Active | extension for zed that adds support for discord rich presence using lsp |
+| 15 | [Discord Presence](https://github.com/xhyrom/zed-discord-presence) | 501 | 🌐 Language | Active | extension for zed that adds support for discord rich presence using lsp |
 | 16 | [Air](https://github.com/posit-dev/air) | 455 | 📦 Other | Active | R formatter and language server |
 | 17 | [Oxc](https://github.com/oxc-project/oxc-zed) | 355 | 🌐 Language | Active | Oxc extension for Zed |
 | 18 | [Catppuccin Blur](https://github.com/jenslys/zed-catppuccin-blur) | 349 | 🎨 Theme | Active | Catppuccin Theme but as blurred variants + custom ones |
@@ -81,7 +81,7 @@ The most popular Zed extensions ranked by GitHub stars.
 | 24 | [Tsrx](https://github.com/tsrx-org/tsrx) | 230 | 📦 Other | Active | TSRX language, compilers, tooling, and editor integrations |
 | 25 | [wakatime](https://github.com/wakatime/zed-wakatime) | 228 | 🌐 Language | Active | Zed plugin for automatic time tracking and metrics generated from your programming activity. |
 | 26 | [GDScript](https://github.com/GDQuest/zed-gdscript) | 222 | 🌐 Language | Active | Zed support for the Godot game engine and the GDScript language |
-| 27 | [Typst](https://github.com/WeetHet/typst.zed) | 217 | 🌐 Language | Active | Typst extension for zed |
+| 27 | [Typst](https://github.com/WeetHet/typst.zed) | 218 | 🌐 Language | Active | Typst extension for zed |
 | 28 | [Vue](https://github.com/zed-extensions/vue) | 217 | 🌐 Language | Active | Vue support |
 | 29 | [Css Modules Kit](https://github.com/mizdra/css-modules-kit) | 214 | 🌐 Language | Active | A toolkit for making CSS Modules useful. |
 | 30 | [Postgres Context Server](https://github.com/zed-extensions/postgres-context-server) | 209 | 🔧 Tool | Active | An extension providing a Model Context Server extension for PostgreSQL |
@@ -90,7 +90,7 @@ The most popular Zed extensions ranked by GitHub stars.
 | 33 | [Fun Web Theme](https://github.com/omdxp/fun) | 197 | 🌐 Language | Active | Fun is a statically-typed language that transpiles to C, combining safety and performance with C's efficiency. |
 | 34 | [C#](https://github.com/zed-extensions/csharp) | 195 | 🌐 Language | Active | C# support |
 | 35 | [Comments Highlighter](https://github.com/thedadams/zed-comment) | 192 | 🌐 Language | Active | A comment extension for the Zed editor |
-| 36 | [Cendre Theme](https://github.com/Aejkatappaja/cendre) | 186 | 🎨 Theme | Active | A dark colorscheme for Neovim. One wood fire, taken apart: five pigments, none of them chosen. |
+| 36 | [Cendre Theme](https://github.com/Aejkatappaja/cendre) | 187 | 🎨 Theme | Active | A dark colorscheme for Neovim. One wood fire, taken apart: five pigments, none of them chosen. |
 | 37 | [macOS Classic Theme](https://github.com/huacnlee/zed-theme-macos-classic) | 180 | 🎨 Theme | Active | A macOS native style theme for Zed, let it same like native app in macOS. |
 | 38 | [Jarl](https://github.com/etiennebacher/jarl) | 176 | 📦 Other | Active | Just another R linter |
 | 39 | [Lini](https://github.com/monfa-red/lini) | 171 | 📦 Other | Active | One small language for every figure from plain text — diagrams, charts, sequences, mindmaps, trees, ER schemas, sch... |
@@ -116,23 +116,23 @@ Extensions gaining the most stars over the past 7 days.
 
 | Extension | Stars | Growth | Description |
 |-----------|------:|-------:|-------------|
-| [Slint](https://github.com/slint-ui/slint) | 25.2k | 🔥 +65 | Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python ... |
-| [Rust Glancer](https://github.com/rust-glancer/rust-glancer) | 929 | 🔥 +24 | Lightweight Rust LSP optimized for low memory usage |
-| [Fallow](https://github.com/fallow-rs/fallow) | 5.6k | 🔥 +23 | Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architectu... |
-| [Tombi](https://github.com/tombi-toml/tombi) | 1.3k | +15 | TOML Formatter / Linter / Language Server |
-| [Flexoki Themes](https://github.com/kepano/flexoki) | 4.0k | +11 | An inky color scheme for prose and code. |
-| [Clice](https://github.com/clice-io/clice) | 2.2k | +10 | A C/C++, Objective-C and CUDA language server built on Clang: crash-isolated worker processes, C++20 modules and comp... |
+| [Slint](https://github.com/slint-ui/slint) | 25.2k | 🔥 +59 | Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python ... |
+| [Fallow](https://github.com/fallow-rs/fallow) | 5.6k | 🔥 +25 | Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architectu... |
+| [Rust Glancer](https://github.com/rust-glancer/rust-glancer) | 930 | 🔥 +20 | Lightweight Rust LSP optimized for low memory usage |
+| [Clice](https://github.com/clice-io/clice) | 2.2k | +14 | A C/C++, Objective-C and CUDA language server built on Clang: crash-isolated worker processes, C++20 modules and comp... |
+| [Tombi](https://github.com/tombi-toml/tombi) | 1.3k | +13 | TOML Formatter / Linter / Language Server |
+| [Flexoki Themes](https://github.com/kepano/flexoki) | 4.0k | +9 | An inky color scheme for prose and code. |
 | [Sqruff](https://github.com/quarylabs/sqruff) | 1.4k | +8 | Fast SQL formatter/linter |
-| [Agnix](https://github.com/avifenesh/agnix) | 536 | +6 | The missing linter and lsp for AI coding assistants. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP. Plugin for ... |
+| [Agnix](https://github.com/avifenesh/agnix) | 537 | +6 | The missing linter and lsp for AI coding assistants. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP. Plugin for ... |
+| [Cendre Theme](https://github.com/Aejkatappaja/cendre) | 187 | +4 | A dark colorscheme for Neovim. One wood fire, taken apart: five pigments, none of them chosen. |
+| [Discord Presence](https://github.com/xhyrom/zed-discord-presence) | 501 | +4 | extension for zed that adds support for discord rich presence using lsp |
+| [Lean 4](https://github.com/blackbird314/zed-lean4) | 78 | +4 | Lean 4 support for Zed, with proof goals, Unicode input, diagnostics, and snippets. |
 | [Syntaqlite Lsp](https://github.com/LalitMaganti/syntaqlite) | 835 | +4 | A fast parser, formatter, static analyzer, and language server for SQLite SQL. |
-| [Bugstalker Dap](https://github.com/godzie44/BugStalker) | 1.4k | +3 | Rust debugger for Linux x86-64 |
-| [Cendre Theme](https://github.com/Aejkatappaja/cendre) | 186 | +3 | A dark colorscheme for Neovim. One wood fire, taken apart: five pigments, none of them chosen. |
-| [Discord Presence](https://github.com/xhyrom/zed-discord-presence) | 500 | +3 | extension for zed that adds support for discord rich presence using lsp |
+| [Veryl](https://github.com/veryl-lang/veryl) | 1.1k | +4 | Veryl: A Modern Hardware Description Language |
 | [GDScript](https://github.com/GDQuest/zed-gdscript) | 222 | +3 | Zed support for the Godot game engine and the GDScript language |
-| [Lean 4](https://github.com/blackbird314/zed-lean4) | 77 | +3 | Lean 4 support for Zed, with proof goals, Unicode input, diagnostics, and snippets. |
 | [Smalisp](https://github.com/AbhiTheModder/smalisp) | 42 | +3 |  A very simple language server for smali with definition support & auto-completion. |
-| [Veryl](https://github.com/veryl-lang/veryl) | 1.1k | +3 | Veryl: A Modern Hardware Description Language |
-| [Arity Language Server](https://github.com/jolars/arity) | 51 | +2 | Language server, formatter, and linter for R |
+| [Badness Language Server](https://github.com/jolars/badness) | 126 | +2 | LaTeX language server, formatter, and linter |
+| [Bugstalker Dap](https://github.com/godzie44/BugStalker) | 1.4k | +2 | Rust debugger for Linux x86-64 |
 | [Catppuccin Blur](https://github.com/jenslys/zed-catppuccin-blur) | 349 | +2 | Catppuccin Theme but as blurred variants + custom ones |
 | [Depsy Lsp](https://github.com/mpiton/zed-depsy) | 45 | +2 | Dependi extension for the Zed editor — manage and update dependencies inline |
 | [JetBrains Themes](https://github.com/artemevsevev/zed-theme-jetbrains) | 62 | +2 | JetBrains Themes for Zed Editor |
@@ -149,9 +149,6 @@ New extensions added to the Zed registry in the last 30 days.
 | Extension | Stars | Category | Description |
 |-----------|------:|----------|-------------|
 | [Zzz Nano Theme](https://github.com/lizyoko9/zzz-nano-theme) | 1 | 📦 Other | A minimalist dark and light theme for VS Code, Zed, Neovim, and Base24. |
-| [Super](https://github.com/super-ts/super-extension-zed) | 0 | 🌐 Language | Zed extension for Super .super files: syntax highlighting, errors, completion and formatting. |
-| [Clearsight Theme](https://github.com/tms-outsource/clearsight-vscode) | 2 | 📦 Other | Accessible VS Code theme: WCAG AA contrast on every color, colorblind-safe. Dark, Soft and Light. |
-| [Sqruff](https://github.com/quarylabs/sqruff) | 1.4k | 🔧 Tool | Fast SQL formatter/linter |
 
 
 <div align="right"><sub><a href="#contents">↑ Back to top</a></sub></div>
@@ -170,7 +167,7 @@ Color themes and icon packs for Zed.
 | 4 | [Catppuccin Blur](https://github.com/jenslys/zed-catppuccin-blur) | 349 | Catppuccin Theme but as blurred variants + custom ones |
 | 5 | [Catppuccin Icons](https://github.com/catppuccin/zed-icons) | 318 | 🦊 Soothing pastel icons for Zed |
 | 6 | [Nightfox](https://github.com/cange/nightfox.zed) | 200 | 🦊 Zed editor theme ported from Neovim |
-| 7 | [Cendre Theme](https://github.com/Aejkatappaja/cendre) | 186 | A dark colorscheme for Neovim. One wood fire, taken apart: five pigments, none of them chosen. |
+| 7 | [Cendre Theme](https://github.com/Aejkatappaja/cendre) | 187 | A dark colorscheme for Neovim. One wood fire, taken apart: five pigments, none of them chosen. |
 | 8 | [macOS Classic Theme](https://github.com/huacnlee/zed-theme-macos-classic) | 180 | A macOS native style theme for Zed, let it same like native app in macOS. |
 | 9 | [Zedokai](https://github.com/slymax/zedokai) | 163 | a theme for Zed based on the Monokai Pro color scheme |
 | 10 | [Tokyo Night Themes](https://github.com/ssaunderss/zed-tokyo-night) | 139 | Tokyo Night Themes for the Zed IDE |
@@ -183,7 +180,7 @@ Color themes and icon packs for Zed.
 | 17 | [XY-Zed Theme](https://github.com/zarifpour/xy-zed) | 91 | 🐈‍⬛ A sleek and sophisticated dark theme for Zed with vibrant, intelligent syntax highlighting. |
 | 18 | [Lumin](https://github.com/frypan05/Lumin) | 87 | Minimalistic everyday theme for Zed. |
 | 19 | [Dracula](https://github.com/dracula/zed) | 86 | 🧛🏻‍♂️ Dark theme for Zed |
-| 20 | [Sora Theme](https://github.com/Aejkatappaja/sora) | 83 | 空 A deep colorscheme for Neovim. Ethereal cyan, muted accents, near-black canvas. |
+| 20 | [Sora Theme](https://github.com/Aejkatappaja/sora) | 84 | 空 A deep colorscheme for Neovim. Ethereal cyan, muted accents, near-black canvas. |
 | 21 | [Kanso Theme](https://github.com/webhooked/kanso-zed) | 82 | A dark theme that invites focus, not attention. An elegant evolution of the original Kanagawa theme. |
 | 22 | [Kanagawa Themes](https://github.com/ethangilmore/zed-kanagawa) | 81 | 🌊 Zed port of rebelot's Kanagawa.nvim theme |
 | 23 | [Xcode Themes](https://github.com/skarline/zed-xcode-themes) | 79 | 🍎 Recreate Xcode's native feel in Zed with authentic themes for a seamless, Apple-inspired coding environment. |
@@ -507,105 +504,105 @@ Color themes and icon packs for Zed.
 | 341 | [Phine Theme](https://github.com/phisch/phine-zed) | 2 | A phine zed theme. |
 | 342 | [Pure Black High Contrast](https://github.com/Dhanush-S-Gowda/zed-theme-Pure-Black-High-Contrast) | 2 | Pure black & high contrast theme for Zed with bright syntax colors |
 | 343 | [Relaxed](https://github.com/Relaxed-Theme/zed-theme-relaxed) | 2 | 🕶️ A relaxed Zed theme to take a more relaxed view of things. |
-| 344 | [Rosévin](https://github.com/anson-ryea/rosevin-zed) | 2 | 🍷 Tipsy warm theme for Zed, inspired by PinkCatBoo |
-| 345 | [Suannhai Theme](https://github.com/WeiTing1991/suannhai-theme) | 2 | a colorschema inspired by Taiwanese and Japanese traditional color platte |
-| 346 | [Technicolor Theme](https://github.com/phaux/technicolor) | 2 | Dark and colorful theme |
-| 347 | [TensorFoundry](https://github.com/tensorfoundrylabs/theme-zed) | 2 | Our internal  Zed dark theme. |
-| 348 | [Underground theme](https://github.com/i-amdroid/zed-underground-theme) | 2 | Underground theme for Zed editor |
-| 349 | [V Theme](https://github.com/necm1/v-zed-theme) | 2 | Yet another theme for Zed |
-| 350 | [Version 14](https://github.com/version14/zed-theme) | 2 | Dark, blurred, black, and light themes for Zed, inspired by the Version 14 brand palette. |
-| 351 | [Visual Studio Dark Theme](https://github.com/ralnss/zed-visual-studio-dark) | 2 | The dark theme of Visual Studio for Zed |
-| 352 | [VS Code 2026 Theme](https://github.com/eugenebokhan/zed-vs-code-2026-theme) | 2 | A VS Code 2026-inspired light and dark palette for editors and terminals. |
-| 353 | [Your Name. Theme](https://github.com/TheAhumMaitra/Your-Name-Zed-theme) | 2 | Your Name. theme for Zed |
-| 354 | [Zacess Themes](https://github.com/zacesshq/themes) | 2 | High contrast and warm code themes for low vision and dyslexia: one palette in ten looks, each checked for contrast, ... |
-| 355 | [Zedbox](https://github.com/isaiah-hamilton/zedbox) | 2 | A native Zed port of Gruvbox and Gruvbox Material themes with thoughtful improvements. |
-| 356 | [0xtz Theme](https://github.com/0xtz/0xtz-theme) | 1 | A top-tier theme for Zed text editor, meticulously crafted by 0xtz and an AI assistant, inspired by the Andromeda VS ... |
-| 357 | [Ad Astra](https://github.com/ugi-dev/ad-astra-zed) | 1 | About 🌌 Ad Astra: Zed dark & light Theme |
-| 358 | [Adaltas Theme](https://github.com/adaltas/zed-adaltas-theme) | 1 | The Adaltas Zed theme is a Dark theme with decent contrast for the Zed editor. |
-| 359 | [Adech](https://github.com/adechlien/adech-theme-zed) | 1 | Adech Theme for Zed IDE |
-| 360 | [Air Theme](https://github.com/franzgollhammer/air-theme-zed) | 1 | Zed port of JetBrains Air theme — calm dark + light + italic variants |
-| 361 | [Akhdar by aramb-dev](https://github.com/aramb-dev/akhdar-by-aramb-dev-theme) | 1 | A green-accented dark and light theme for Zed, built around the aramb-dev brand green. |
-| 362 | [Ashen](https://github.com/adhi-thirumala/ashen.zed) | 1 | ashen theme (by ficd) ported to zed (the cool editor written in rust) |
-| 363 | [Atomic Dark](https://github.com/atomic-dark/zed) | 1 | A developer-friendly collection of widely-used syntax themes with OLED support and enhanced contrast for zed editor. |
-| 364 | [Azutiku Theme](https://github.com/bwind/zed-azutiku-theme) | 1 | A dark theme for Zed with a gentle, soft palette that's easy on the eyes. |
-| 365 | [Blackrain Theme](https://github.com/kurokirasama/zed_blackrain_theme) | 1 | A dark theme for Zed inspired by Sublime Text's Black Rain theme |
-| 366 | [Blade Runner 2049 Theme](https://github.com/Takk8IS/blade-runner-2049-theme-for-zed) | 1 | 📺 A cyberpunk aesthetic theme based on the command line interface of Blade Runner 2049, inspired by the film's dys... |
-| 367 | [Blanche](https://github.com/kwonoj/zed-blanche) | 1 | Blanche theme port for Zed editor |
-| 368 | [Blueprint Dark Theme](https://github.com/SM2507/blueprint-dark-theme) | 1 | A dark theme for the Zed code editor |
-| 369 | [CarbonEmber](https://github.com/HurrellT/CarbonEmber) | 1 | A dark theme for Zed Editor inspired by EdenEasts Nightfox, Carbonfox variant, nvim theme and Material Theme for synt... |
-| 370 | [Catppuccin Black Theme](https://github.com/ek2kk/catppuccin-black-zed) | 1 | True black Catppuccin theme for Zed (finally!) |
-| 371 | [Catthode](https://github.com/catthode/zed) | 1 | Warm OLED theme for Zed |
-| 372 | [Chalice](https://github.com/huangkairan/chalice-theme-zed) | 1 | Chalice theme for Zed |
-| 373 | [Charbox Theme](https://github.com/monarcode/charbox-zed) | 1 | A warm, crisp & high-contrast Gruvbox-inspired theme. |
-| 374 | [Charcoal Theme](https://github.com/ignasius-j-s/charcoal-theme) | 1 | A dark theme optimized for very low screen brightness and code readability |
-| 375 | [VSCode Icons](https://github.com/chawyehsu/zed-vscode-icons-theme) | 1 | 🍇 vscode-icons theme for Zed |
-| 376 | [Cisco Theme](https://github.com/thommorais/zed-cisco-theme) | 1 | A very simple theme for Zed. |
-| 377 | [Claude Warm Theme](https://github.com/intherejeet/claude-warm-theme) | 1 | A warm, amber-tinted dark and light theme for Zed, inspired by Claude Code's terminal aesthetic |
-| 378 | [codeSTACKr theme](https://github.com/Pjort/codestackr-zed) | 1 | A port of the popular codeSTACKr VS Code theme for Zed Editor |
-| 379 | [Codigrate Themes](https://github.com/codigrate/zed-themes) | 1 | Codigrate themes for Zed: nature and city inspired editor themes, UI, syntax and terminal |
-| 380 | [Copper Charcoal](https://github.com/AntonZavalniuk/copper-charcoal-theme) | 1 | A meticulously crafted dark theme for the Zed editor, designed to balance deep charcoal surface tones with warm coppe... |
-| 381 | [Darcula Forest](https://github.com/oryanm/darcula-forest-zed) | 1 | Darcula Forest Zed Theme |
-| 382 | [Darker Horizon Theme](https://github.com/ewwwdp/dark-horizon-zed) | 1 | Zed theme |
-| 383 | [Earthsong](https://github.com/hsjoberg/zedsong) | 1 | A Zed port of Dayle Rees' Earthsong theme. |
-| 384 | [FantastIcons](https://github.com/caiolandgraf/fantasticons-zed) | 1 | A fastastic icon theme for Zed |
-| 385 | [Flat Themes](https://github.com/Aatricks/zed-flat-theme) | 1 | A clean, minimalist dark theme for Zed. |
-| 386 | [Fleury](https://github.com/1ay1/fleury-zed-theme) | 1 | Warm, rusty Fleury theme for Zed editor inspired by bronze and copper |
-| 387 | [Formosa Theme](https://github.com/takeshiyu/formosa-zed-theme) | 1 | Formosa Theme inspired by Porsche 911 Carrera T |
-| 388 | [Fozzy](https://github.com/juxta-tad/fozzy-zed) | 1 | Dark carbon theme with warm earthy syntax colors |
-| 389 | [Framer Dark Theme](https://github.com/gxanshu/zed-framer-dark) | 1 | A dark, minimalist theme for the Zed editor, ported from Framer's code editor. |
-| 390 | [FujiHaze Theme](https://github.com/BinaryMoura/FujiHaze-Theme) | 1 | A serene Zed IDE theme inspired by the quiet beauty of Mount Fuji and traditional Japanese countryside |
-| 391 | [Galarian Slowpoke Theme](https://github.com/charmingruby/g-slowpoke-zed-theme) | 1 | A calm, pastel dark theme for Zed, inspired by Galarian Slowpoke. |
-| 392 | [Gatito Theme](https://github.com/lozinsky/zed-gatito-theme) | 1 | Zed version of the popular Gatito Theme for VSCode |
-| 393 | [Glazier](https://github.com/airgap/glazier) | 1 | Glassy themes for Zed |
-| 394 | [Gruvchad](https://github.com/hey-ewan/zed-gruvchad) | 1 | Gruvchad theme from NvChad. |
-| 395 | [Haven](https://github.com/GersonDantas/Haven-Theme) | 1 | A comfort-focused theme collection for Zed inspired by Dracula. |
-| 396 | [Hex Light Theme](https://github.com/coghost/light-zed-theme) | 1 | light theme for zed with syntax highlight |
-| 397 | [V Theme](https://github.com/hilleer/zed-v-theme) | 1 | A Zed port of the vscode V theme |
-| 398 | [Horizon Extended](https://github.com/lancewilhelm/horizon-extended.zed) | 1 | A port of the Horizon Extended theme over to Zed |
-| 399 | [Hot Dog Stand](https://github.com/CoasterFan5/hotdog-stand-zed) | 1 | Hotdog stand theme pack for zed |
-| 400 | [IDX Theme](https://github.com/kr-aman-sharma/idx-theme) | 1 | Project IDX is alive |
-| 401 | [InuzDev Coffee theme](https://github.com/InuzDev/inuzdev-coffee-theme) | 1 | A zed personalized theme, I will keep this updated and try to make it more pleasant to the eye. |
-| 402 | [JetBrains High Contrast](https://github.com/cringoleg/jetbrains-high-contrast-zed) | 1 | A port of the JetBrains High Contrast accessibility theme for Zed |
-| 403 | [Jellybeans Theme](https://github.com/sdawn29/jellybeans-theme) | 1 | A colorful dark theme for Zed editor inspired by Jellybeans color scheme. |
-| 404 | [LiG](https://github.com/0froq/zed-theme-LiG) | 1 | LiG for Zed: four editor themes generated from the shared OKLCH core |
-| 405 | [Lights Out](https://github.com/Ajiva-D/lights-out-theme-zed) | 1 | Lights out theme for Zed  |
-| 406 | [Lonely Planet Theme](https://github.com/Jbonez87/lonely-planet-theme) | 1 | A Zed syntax highlighting theme that uses the Lonely Planet Rizzo styles and colors |
-| 407 | [Lotus Theme](https://github.com/skylissh/lotus-theme-zed) | 1 | 🌸 Port of Lotus Theme for Zed Editor |
-| 408 | [Lumina](https://github.com/alexjthomson/lumina-theme-zed) | 1 | A Zed theme that's easy on the eyes. |
-| 409 | [Malibu theme](https://github.com/michael-andreuzza/malibu-theme-zed) | 1 | Malibu theme for Zed code editor |
-| 410 | [Mantle](https://github.com/madi-zh/mantle-theme) | 1 | Just for fun vibe-coded mantle theme for zed ide |
-| 411 | [MimoCode-theme](https://github.com/jadmadi/zed-mimoCode-theme) | 1 | A warm dark theme for Zed with signature orange accents. |
-| 412 | [Molten Theme](https://github.com/vaqxai/zed-molten-theme) | 1 | A red-orange-dark theme for your editor. Derived from Ayu Dark. |
-| 413 | [Monobrut](https://github.com/akullpp/monobrut-theme) | 1 | A dark brutalist theme with Monokai colors for Zed. |
-| 414 | [Monochrome Amber](https://github.com/yusefkarim/zed-monochrome-amber) | 1 | A mostly-monochrome theme for Zed with warm amber accents, in dark and light variants, adapted from Josias Beem's Mon... |
-| 415 | [Monokai Nebula](https://github.com/JacobCallahan/monokai-nebula-zed) | 1 | A deep and vivid Monokai-inspired theme for the Zed editor |
-| 416 | [Monokai Sharp](https://github.com/kasper9n/monokai-sharp-zed-theme) | 1 | Monokai Sharp theme for Zed |
-| 417 | [Mountain](https://github.com/xproklyatx/mountain-theme) | 1 | Port of Mountain theme for Zed edittor. |
-| 418 | [Neo Brutalism](https://github.com/vishnuroshan/zed-neo-brutalism) | 1 | A raw, high-contrast neo-brutalist theme for the Zed editor |
-| 419 | [Neutral Theme](https://github.com/dustinbturner/neutral-theme) | 1 | Clean, minimal, neutral color palette. |
-| 420 | [Newspaper](https://github.com/ibehren1/zed-newspaper-theme) | 1 | Flat, monochrome, letterpress/e-ink theme. Newsprint surfaces that never reach white, near-black ink text, square cor... |
-| 421 | [Night Shift Theme](https://github.com/Jean-Tinland/zed-theme-night-shift) | 1 | A clean desatured zed theme  |
-| 422 | [Nightingale](https://github.com/xeind/nightingale-zed) | 1 | Night theme with warm contrast |
-| 423 | [Nostromo UI](https://github.com/tscritch/nostromo-ui-theme) | 1 | Zed theme based on the Nostromo computer UI from the movie Alien |
-| 424 | [Nous Alt Theme](https://github.com/lvabarajithan/nous-alt-theme) | 1 | Nous Alt theme for Zed |
-| 425 | [Obsidian Sunset Theme](https://github.com/lczerniawski/ObsidianSunset-Zed) | 1 | Obsidian Sunset is a dark and colorful theme for Zed, VSCode and IntelliJ that enhances the readability and aesthetic... |
-| 426 | [OC-2 Theme](https://github.com/nstlgy/oc-2-theme) | 1 | A light and dark Zed theme based on the OC-2 color palette. |
-| 427 | [Ocean Dark Motifs Theme](https://github.com/kirqe/zed-ocean-dark-motifs-theme) | 1 | Ocean Dark Motifs theme for Zed |
-| 428 | [oh-lucy](https://github.com/abdurrehman0206/Oh-Lucy) | 1 | Oh Lucy Theme For Zed |
-| 429 | [Olive Green](https://github.com/dalpat/zed-olive-green) | 1 | Olive Green: muted green dark and warm ivory light themes for Zed, with gold and teal syntax |
-| 430 | [One Dark Ocean](https://github.com/george-aidonidis/zed-one-dark-ocean) | 1 | A zed theme based on one dark with vivid colors |
-| 431 | [One Dark Vibrant](https://github.com/julian-graf/zed-one-dark-vibrant) | 1 | A Zed-port of José Rodríguez' One Dark Vibrant theme for VSCode: https://github.com/josergz/one-dark-vibrant-theme |
-| 432 | [onurb theme](https://github.com/brunoocrv/onurb-zed) | 1 | A dark theme for Zed |
-| 433 | [orng](https://github.com/aefly/orng) | 1 | 🍊 Your editor called — it wants more orange. Bold accents, crisp contrast, dark & light. |
-| 434 | [Penumbra](https://github.com/jbisits/penumbra-zed) | 1 | Penumbra colour theme for zed |
-| 435 | [Pink Candy](https://github.com/paulovictor237/pink-candy-theme) | 1 | Pink Candy dark theme for Zed — port of the VS Code Pink Candy theme by KubaP |
-| 436 | [Pink Cat Boo](https://github.com/jjsalinas/PinkCatBooZed) | 1 | The pink theme for Zed Editor |
-| 437 | [Pinkzuna](https://github.com/memiux/pinkzuna-zed) | 1 | A Zed editor theme inspired by Kizuna AI 🎀 |
-| 438 | [Polycarbonate Dark Theme](https://github.com/Sha1rholder/polycarbonate-dark-theme) | 1 | Turn Zed into a clean slab of dark glass. |
-| 439 | [Radical Reborn](https://github.com/AquaOctet/radical-reborn) | 1 | A dark theme for radical hacking inspired by retro futuristic design for the ZED Editor and VSCODE |
-| 440 | [Replicant](https://github.com/pierrenel/replicant) | 1 | Zed theme port of Kenzie Bottoms' Replicant (VS Code) theme |
-| 441 | [Resonance with Hatsune Miku](https://github.com/yuzukq/zed-theme-Resonance-with-HatsuneMiku) | 1 | A Zed theme inspired by Hatsune Miku's teal and pink. Dark and light variants, with syntax colors in three lightness ... |
-| 442 | [Retrofit Theme](https://github.com/snapsnapturtle/retrofit-zed) | 1 | A carefully crafted Zed theme with muted accent colors optimized for readability on dark backgrounds. |
+| 344 | [Retrofit Theme](https://github.com/snapsnapturtle/retrofit-zed) | 2 | A carefully crafted Zed theme with muted accent colors optimized for readability on dark backgrounds. |
+| 345 | [Rosévin](https://github.com/anson-ryea/rosevin-zed) | 2 | 🍷 Tipsy warm theme for Zed, inspired by PinkCatBoo |
+| 346 | [Suannhai Theme](https://github.com/WeiTing1991/suannhai-theme) | 2 | a colorschema inspired by Taiwanese and Japanese traditional color platte |
+| 347 | [Technicolor Theme](https://github.com/phaux/technicolor) | 2 | Dark and colorful theme |
+| 348 | [TensorFoundry](https://github.com/tensorfoundrylabs/theme-zed) | 2 | Our internal  Zed dark theme. |
+| 349 | [Underground theme](https://github.com/i-amdroid/zed-underground-theme) | 2 | Underground theme for Zed editor |
+| 350 | [V Theme](https://github.com/necm1/v-zed-theme) | 2 | Yet another theme for Zed |
+| 351 | [Version 14](https://github.com/version14/zed-theme) | 2 | Dark, blurred, black, and light themes for Zed, inspired by the Version 14 brand palette. |
+| 352 | [Visual Studio Dark Theme](https://github.com/ralnss/zed-visual-studio-dark) | 2 | The dark theme of Visual Studio for Zed |
+| 353 | [VS Code 2026 Theme](https://github.com/eugenebokhan/zed-vs-code-2026-theme) | 2 | A VS Code 2026-inspired light and dark palette for editors and terminals. |
+| 354 | [Your Name. Theme](https://github.com/TheAhumMaitra/Your-Name-Zed-theme) | 2 | Your Name. theme for Zed |
+| 355 | [Zacess Themes](https://github.com/zacesshq/themes) | 2 | High contrast and warm code themes for low vision and dyslexia: one palette in ten looks, each checked for contrast, ... |
+| 356 | [Zedbox](https://github.com/isaiah-hamilton/zedbox) | 2 | A native Zed port of Gruvbox and Gruvbox Material themes with thoughtful improvements. |
+| 357 | [0xtz Theme](https://github.com/0xtz/0xtz-theme) | 1 | A top-tier theme for Zed text editor, meticulously crafted by 0xtz and an AI assistant, inspired by the Andromeda VS ... |
+| 358 | [Ad Astra](https://github.com/ugi-dev/ad-astra-zed) | 1 | About 🌌 Ad Astra: Zed dark & light Theme |
+| 359 | [Adaltas Theme](https://github.com/adaltas/zed-adaltas-theme) | 1 | The Adaltas Zed theme is a Dark theme with decent contrast for the Zed editor. |
+| 360 | [Adech](https://github.com/adechlien/adech-theme-zed) | 1 | Adech Theme for Zed IDE |
+| 361 | [Air Theme](https://github.com/franzgollhammer/air-theme-zed) | 1 | Zed port of JetBrains Air theme — calm dark + light + italic variants |
+| 362 | [Akhdar by aramb-dev](https://github.com/aramb-dev/akhdar-by-aramb-dev-theme) | 1 | A green-accented dark and light theme for Zed, built around the aramb-dev brand green. |
+| 363 | [Ashen](https://github.com/adhi-thirumala/ashen.zed) | 1 | ashen theme (by ficd) ported to zed (the cool editor written in rust) |
+| 364 | [Atomic Dark](https://github.com/atomic-dark/zed) | 1 | A developer-friendly collection of widely-used syntax themes with OLED support and enhanced contrast for zed editor. |
+| 365 | [Azutiku Theme](https://github.com/bwind/zed-azutiku-theme) | 1 | A dark theme for Zed with a gentle, soft palette that's easy on the eyes. |
+| 366 | [Blackrain Theme](https://github.com/kurokirasama/zed_blackrain_theme) | 1 | A dark theme for Zed inspired by Sublime Text's Black Rain theme |
+| 367 | [Blade Runner 2049 Theme](https://github.com/Takk8IS/blade-runner-2049-theme-for-zed) | 1 | 📺 A cyberpunk aesthetic theme based on the command line interface of Blade Runner 2049, inspired by the film's dys... |
+| 368 | [Blanche](https://github.com/kwonoj/zed-blanche) | 1 | Blanche theme port for Zed editor |
+| 369 | [Blueprint Dark Theme](https://github.com/SM2507/blueprint-dark-theme) | 1 | A dark theme for the Zed code editor |
+| 370 | [CarbonEmber](https://github.com/HurrellT/CarbonEmber) | 1 | A dark theme for Zed Editor inspired by EdenEasts Nightfox, Carbonfox variant, nvim theme and Material Theme for synt... |
+| 371 | [Catppuccin Black Theme](https://github.com/ek2kk/catppuccin-black-zed) | 1 | True black Catppuccin theme for Zed (finally!) |
+| 372 | [Catthode](https://github.com/catthode/zed) | 1 | Warm OLED theme for Zed |
+| 373 | [Chalice](https://github.com/huangkairan/chalice-theme-zed) | 1 | Chalice theme for Zed |
+| 374 | [Charbox Theme](https://github.com/monarcode/charbox-zed) | 1 | A warm, crisp & high-contrast Gruvbox-inspired theme. |
+| 375 | [Charcoal Theme](https://github.com/ignasius-j-s/charcoal-theme) | 1 | A dark theme optimized for very low screen brightness and code readability |
+| 376 | [VSCode Icons](https://github.com/chawyehsu/zed-vscode-icons-theme) | 1 | 🍇 vscode-icons theme for Zed |
+| 377 | [Cisco Theme](https://github.com/thommorais/zed-cisco-theme) | 1 | A very simple theme for Zed. |
+| 378 | [Claude Warm Theme](https://github.com/intherejeet/claude-warm-theme) | 1 | A warm, amber-tinted dark and light theme for Zed, inspired by Claude Code's terminal aesthetic |
+| 379 | [codeSTACKr theme](https://github.com/Pjort/codestackr-zed) | 1 | A port of the popular codeSTACKr VS Code theme for Zed Editor |
+| 380 | [Codigrate Themes](https://github.com/codigrate/zed-themes) | 1 | Codigrate themes for Zed: nature and city inspired editor themes, UI, syntax and terminal |
+| 381 | [Copper Charcoal](https://github.com/AntonZavalniuk/copper-charcoal-theme) | 1 | A meticulously crafted dark theme for the Zed editor, designed to balance deep charcoal surface tones with warm coppe... |
+| 382 | [Darcula Forest](https://github.com/oryanm/darcula-forest-zed) | 1 | Darcula Forest Zed Theme |
+| 383 | [Darker Horizon Theme](https://github.com/ewwwdp/dark-horizon-zed) | 1 | Zed theme |
+| 384 | [Earthsong](https://github.com/hsjoberg/zedsong) | 1 | A Zed port of Dayle Rees' Earthsong theme. |
+| 385 | [FantastIcons](https://github.com/caiolandgraf/fantasticons-zed) | 1 | A fastastic icon theme for Zed |
+| 386 | [Flat Themes](https://github.com/Aatricks/zed-flat-theme) | 1 | A clean, minimalist dark theme for Zed. |
+| 387 | [Fleury](https://github.com/1ay1/fleury-zed-theme) | 1 | Warm, rusty Fleury theme for Zed editor inspired by bronze and copper |
+| 388 | [Formosa Theme](https://github.com/takeshiyu/formosa-zed-theme) | 1 | Formosa Theme inspired by Porsche 911 Carrera T |
+| 389 | [Fozzy](https://github.com/juxta-tad/fozzy-zed) | 1 | Dark carbon theme with warm earthy syntax colors |
+| 390 | [Framer Dark Theme](https://github.com/gxanshu/zed-framer-dark) | 1 | A dark, minimalist theme for the Zed editor, ported from Framer's code editor. |
+| 391 | [FujiHaze Theme](https://github.com/BinaryMoura/FujiHaze-Theme) | 1 | A serene Zed IDE theme inspired by the quiet beauty of Mount Fuji and traditional Japanese countryside |
+| 392 | [Galarian Slowpoke Theme](https://github.com/charmingruby/g-slowpoke-zed-theme) | 1 | A calm, pastel dark theme for Zed, inspired by Galarian Slowpoke. |
+| 393 | [Gatito Theme](https://github.com/lozinsky/zed-gatito-theme) | 1 | Zed version of the popular Gatito Theme for VSCode |
+| 394 | [Glazier](https://github.com/airgap/glazier) | 1 | Glassy themes for Zed |
+| 395 | [Gruvchad](https://github.com/hey-ewan/zed-gruvchad) | 1 | Gruvchad theme from NvChad. |
+| 396 | [Haven](https://github.com/GersonDantas/Haven-Theme) | 1 | A comfort-focused theme collection for Zed inspired by Dracula. |
+| 397 | [Hex Light Theme](https://github.com/coghost/light-zed-theme) | 1 | light theme for zed with syntax highlight |
+| 398 | [V Theme](https://github.com/hilleer/zed-v-theme) | 1 | A Zed port of the vscode V theme |
+| 399 | [Horizon Extended](https://github.com/lancewilhelm/horizon-extended.zed) | 1 | A port of the Horizon Extended theme over to Zed |
+| 400 | [Hot Dog Stand](https://github.com/CoasterFan5/hotdog-stand-zed) | 1 | Hotdog stand theme pack for zed |
+| 401 | [IDX Theme](https://github.com/kr-aman-sharma/idx-theme) | 1 | Project IDX is alive |
+| 402 | [InuzDev Coffee theme](https://github.com/InuzDev/inuzdev-coffee-theme) | 1 | A zed personalized theme, I will keep this updated and try to make it more pleasant to the eye. |
+| 403 | [JetBrains High Contrast](https://github.com/cringoleg/jetbrains-high-contrast-zed) | 1 | A port of the JetBrains High Contrast accessibility theme for Zed |
+| 404 | [Jellybeans Theme](https://github.com/sdawn29/jellybeans-theme) | 1 | A colorful dark theme for Zed editor inspired by Jellybeans color scheme. |
+| 405 | [LiG](https://github.com/0froq/zed-theme-LiG) | 1 | LiG for Zed: four editor themes generated from the shared OKLCH core |
+| 406 | [Lights Out](https://github.com/Ajiva-D/lights-out-theme-zed) | 1 | Lights out theme for Zed  |
+| 407 | [Lonely Planet Theme](https://github.com/Jbonez87/lonely-planet-theme) | 1 | A Zed syntax highlighting theme that uses the Lonely Planet Rizzo styles and colors |
+| 408 | [Lotus Theme](https://github.com/skylissh/lotus-theme-zed) | 1 | 🌸 Port of Lotus Theme for Zed Editor |
+| 409 | [Lumina](https://github.com/alexjthomson/lumina-theme-zed) | 1 | A Zed theme that's easy on the eyes. |
+| 410 | [Malibu theme](https://github.com/michael-andreuzza/malibu-theme-zed) | 1 | Malibu theme for Zed code editor |
+| 411 | [Mantle](https://github.com/madi-zh/mantle-theme) | 1 | Just for fun vibe-coded mantle theme for zed ide |
+| 412 | [MimoCode-theme](https://github.com/jadmadi/zed-mimoCode-theme) | 1 | A warm dark theme for Zed with signature orange accents. |
+| 413 | [Molten Theme](https://github.com/vaqxai/zed-molten-theme) | 1 | A red-orange-dark theme for your editor. Derived from Ayu Dark. |
+| 414 | [Monobrut](https://github.com/akullpp/monobrut-theme) | 1 | A dark brutalist theme with Monokai colors for Zed. |
+| 415 | [Monochrome Amber](https://github.com/yusefkarim/zed-monochrome-amber) | 1 | A mostly-monochrome theme for Zed with warm amber accents, in dark and light variants, adapted from Josias Beem's Mon... |
+| 416 | [Monokai Nebula](https://github.com/JacobCallahan/monokai-nebula-zed) | 1 | A deep and vivid Monokai-inspired theme for the Zed editor |
+| 417 | [Monokai Sharp](https://github.com/kasper9n/monokai-sharp-zed-theme) | 1 | Monokai Sharp theme for Zed |
+| 418 | [Mountain](https://github.com/xproklyatx/mountain-theme) | 1 | Port of Mountain theme for Zed edittor. |
+| 419 | [Neo Brutalism](https://github.com/vishnuroshan/zed-neo-brutalism) | 1 | A raw, high-contrast neo-brutalist theme for the Zed editor |
+| 420 | [Neutral Theme](https://github.com/dustinbturner/neutral-theme) | 1 | Clean, minimal, neutral color palette. |
+| 421 | [Newspaper](https://github.com/ibehren1/zed-newspaper-theme) | 1 | Flat, monochrome, letterpress/e-ink theme. Newsprint surfaces that never reach white, near-black ink text, square cor... |
+| 422 | [Night Shift Theme](https://github.com/Jean-Tinland/zed-theme-night-shift) | 1 | A clean desatured zed theme  |
+| 423 | [Nightingale](https://github.com/xeind/nightingale-zed) | 1 | Night theme with warm contrast |
+| 424 | [Nostromo UI](https://github.com/tscritch/nostromo-ui-theme) | 1 | Zed theme based on the Nostromo computer UI from the movie Alien |
+| 425 | [Nous Alt Theme](https://github.com/lvabarajithan/nous-alt-theme) | 1 | Nous Alt theme for Zed |
+| 426 | [Obsidian Sunset Theme](https://github.com/lczerniawski/ObsidianSunset-Zed) | 1 | Obsidian Sunset is a dark and colorful theme for Zed, VSCode and IntelliJ that enhances the readability and aesthetic... |
+| 427 | [OC-2 Theme](https://github.com/nstlgy/oc-2-theme) | 1 | A light and dark Zed theme based on the OC-2 color palette. |
+| 428 | [Ocean Dark Motifs Theme](https://github.com/kirqe/zed-ocean-dark-motifs-theme) | 1 | Ocean Dark Motifs theme for Zed |
+| 429 | [oh-lucy](https://github.com/abdurrehman0206/Oh-Lucy) | 1 | Oh Lucy Theme For Zed |
+| 430 | [Olive Green](https://github.com/dalpat/zed-olive-green) | 1 | Olive Green: muted green dark and warm ivory light themes for Zed, with gold and teal syntax |
+| 431 | [One Dark Ocean](https://github.com/george-aidonidis/zed-one-dark-ocean) | 1 | A zed theme based on one dark with vivid colors |
+| 432 | [One Dark Vibrant](https://github.com/julian-graf/zed-one-dark-vibrant) | 1 | A Zed-port of José Rodríguez' One Dark Vibrant theme for VSCode: https://github.com/josergz/one-dark-vibrant-theme |
+| 433 | [onurb theme](https://github.com/brunoocrv/onurb-zed) | 1 | A dark theme for Zed |
+| 434 | [orng](https://github.com/aefly/orng) | 1 | 🍊 Your editor called — it wants more orange. Bold accents, crisp contrast, dark & light. |
+| 435 | [Penumbra](https://github.com/jbisits/penumbra-zed) | 1 | Penumbra colour theme for zed |
+| 436 | [Pink Candy](https://github.com/paulovictor237/pink-candy-theme) | 1 | Pink Candy dark theme for Zed — port of the VS Code Pink Candy theme by KubaP |
+| 437 | [Pink Cat Boo](https://github.com/jjsalinas/PinkCatBooZed) | 1 | The pink theme for Zed Editor |
+| 438 | [Pinkzuna](https://github.com/memiux/pinkzuna-zed) | 1 | A Zed editor theme inspired by Kizuna AI 🎀 |
+| 439 | [Polycarbonate Dark Theme](https://github.com/Sha1rholder/polycarbonate-dark-theme) | 1 | Turn Zed into a clean slab of dark glass. |
+| 440 | [Radical Reborn](https://github.com/AquaOctet/radical-reborn) | 1 | A dark theme for radical hacking inspired by retro futuristic design for the ZED Editor and VSCODE |
+| 441 | [Replicant](https://github.com/pierrenel/replicant) | 1 | Zed theme port of Kenzie Bottoms' Replicant (VS Code) theme |
+| 442 | [Resonance with Hatsune Miku](https://github.com/yuzukq/zed-theme-Resonance-with-HatsuneMiku) | 1 | A Zed theme inspired by Hatsune Miku's teal and pink. Dark and light variants, with syntax colors in three lightness ... |
 | 443 | [RetroPC](https://github.com/abhishek-bhatkar/retroPC-zed-theme) | 1 | Amber CRT RetroPC theme for Zed |
 | 444 | [Rewrite Theme](https://github.com/RewriteToday/theme) | 1 | A minimalist and clean theme for Rewrite |
 | 445 | [Rtemis Theme](https://github.com/rtemis-org/rtemis-theme) | 1 | rtemis themes for VS Code, Open VSX, Zed, Ghostty, Quarto, pkgdown |
@@ -911,13 +908,13 @@ Programming language support — syntax highlighting, tree-sitter grammars, and 
 | 1 | [Clice](https://github.com/clice-io/clice) | 2.2k | A C/C++, Objective-C and CUDA language server built on Clang: crash-isolated worker processes, C++20 modules and comp... |
 | 2 | [Lisette](https://github.com/ivov/lisette) | 1.6k | A little language inspired by Rust that compiles to Go |
 | 3 | [Biome](https://github.com/biomejs/biome-zed) | 514 | Biome extension for Zed |
-| 4 | [Discord Presence](https://github.com/xhyrom/zed-discord-presence) | 500 | extension for zed that adds support for discord rich presence using lsp |
+| 4 | [Discord Presence](https://github.com/xhyrom/zed-discord-presence) | 501 | extension for zed that adds support for discord rich presence using lsp |
 | 5 | [Oxc](https://github.com/oxc-project/oxc-zed) | 355 | Oxc extension for Zed |
 | 6 | [TypeScript Language Server](https://github.com/zed-extensions/tsgo) | 283 | Extension for Zed to support TypeScript Native |
 | 7 | [Java](https://github.com/zed-extensions/java) | 237 | Extension for Zed to support Java |
 | 8 | [wakatime](https://github.com/wakatime/zed-wakatime) | 228 | Zed plugin for automatic time tracking and metrics generated from your programming activity. |
 | 9 | [GDScript](https://github.com/GDQuest/zed-gdscript) | 222 | Zed support for the Godot game engine and the GDScript language |
-| 10 | [Typst](https://github.com/WeetHet/typst.zed) | 217 | Typst extension for zed |
+| 10 | [Typst](https://github.com/WeetHet/typst.zed) | 218 | Typst extension for zed |
 | 11 | [Vue](https://github.com/zed-extensions/vue) | 217 | Vue support |
 | 12 | [Css Modules Kit](https://github.com/mizdra/css-modules-kit) | 214 | A toolkit for making CSS Modules useful. |
 | 13 | [Fun Lang](https://github.com/omdxp/fun) | 197 | Fun is a statically-typed language that transpiles to C, combining safety and performance with C's efficiency. |
@@ -942,8 +939,8 @@ Programming language support — syntax highlighting, tree-sitter grammars, and 
 | 32 | [PHP](https://github.com/zed-extensions/php) | 96 | PHP Zed Extension |
 | 33 | [Dockerfile](https://github.com/zed-extensions/dockerfile) | 92 | Dockerfile and Docker Compose support. |
 | 34 | [SQL](https://github.com/zed-extensions/sql) | 88 | SQL language support for Zed |
-| 35 | [Mermaid](https://github.com/gabeidx/zed-mermaid) | 84 | Mermaid support for Zed |
-| 36 | [Lean 4](https://github.com/blackbird314/zed-lean4) | 77 | Lean 4 support for Zed, with proof goals, Unicode input, diagnostics, and snippets. |
+| 35 | [Mermaid](https://github.com/gabeidx/zed-mermaid) | 85 | Mermaid support for Zed |
+| 36 | [Lean 4](https://github.com/blackbird314/zed-lean4) | 78 | Lean 4 support for Zed, with proof goals, Unicode input, diagnostics, and snippets. |
 | 37 | [Luau](https://github.com/4teapo/zed-luau) | 74 | A Zed extension adding Luau support. |
 | 38 | [Solidity](https://github.com/zarifpour/zed-solidity) | 72 | 💠 Solidity language support for Zed. |
 | 39 | [Styx](https://github.com/bearcove/styx) | 70 | STYX: at least it's not YAML |
@@ -953,9 +950,9 @@ Programming language support — syntax highlighting, tree-sitter grammars, and 
 | 43 | [Ansible](https://github.com/kartikvashistha/zed-ansible) | 65 | Ansible Extension for the Zed editor |
 | 44 | [Basher](https://github.com/zed-extensions/bash) | 65 | Bash-language-server support |
 | 45 | [Elixir](https://github.com/zed-extensions/elixir) | 63 | Elixir support |
-| 46 | [Pyrefly](https://github.com/zed-extensions/pyrefly) | 63 | Support for the Pyrefly Python LSP in Zed |
-| 47 | [Gleam](https://github.com/gleam-lang/zed-gleam) | 62 | Gleam language support for Zed |
-| 48 | [NeoCMake](https://github.com/k0tran/zed_neocmake) | 62 | CMake grammar and neocmakelsp for Zed editor |
+| 46 | [NeoCMake](https://github.com/k0tran/zed_neocmake) | 63 | CMake grammar and neocmakelsp for Zed editor |
+| 47 | [Pyrefly](https://github.com/zed-extensions/pyrefly) | 63 | Support for the Pyrefly Python LSP in Zed |
+| 48 | [Gleam](https://github.com/gleam-lang/zed-gleam) | 62 | Gleam language support for Zed |
 | 49 | [Justfile](https://github.com/jackTabsCode/zed-just) | 61 | Zed extension for Justfiles |
 | 50 | [Odin](https://github.com/zed-extensions/odin) | 58 | Odin Language support for Zed |
 | 51 | [LOG](https://github.com/nervenes/zed-log) | 57 | Syntax highlighting for log files in Zed. |
@@ -979,7 +976,7 @@ Programming language support — syntax highlighting, tree-sitter grammars, and 
 | 69 | [Java with Eclipse JDTLS](https://github.com/ABckh/zed-java-language-support-jdtls) | 40 | ☕️ Java language support for Zed with Eclipse JDTLS |
 | 70 | [Emmet](https://github.com/zed-extensions/emmet) | 39 | Emmet support |
 | 71 | [http](https://github.com/tie304/zed-http) | 39 | Http syntax for the zed editor |
-| 72 | [Nu](https://github.com/zed-extensions/nu) | 38 | Zed support for the Nu language (https://www.nushell.sh) |
+| 72 | [Nu](https://github.com/zed-extensions/nu) | 39 | Zed support for the Nu language (https://www.nushell.sh) |
 | 73 | [Starlark](https://github.com/zaucy/zed-starlark) | 38 | Zed Starlark Extension |
 | 74 | [Ty](https://github.com/zed-extensions/ty) | 37 | An extremely fast Python type checker and language server, written in Rust. |
 | 75 | [XML](https://github.com/sweetppro/zed-xml) | 37 | XML syntax highlighting for Zed |
@@ -1446,7 +1443,7 @@ Developer tools — linters, formatters, LSP integrations, and productivity exte
 |--:|-----------|------:|-------------|
 | 1 | [Sqruff](https://github.com/quarylabs/sqruff) | 1.4k | Fast SQL formatter/linter |
 | 2 | [Tombi](https://github.com/tombi-toml/tombi) | 1.3k | TOML Formatter / Linter / Language Server |
-| 3 | [Agnix](https://github.com/avifenesh/agnix) | 536 | The missing linter and lsp for AI coding assistants. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP. Plugin for ... |
+| 3 | [Agnix](https://github.com/avifenesh/agnix) | 537 | The missing linter and lsp for AI coding assistants. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP. Plugin for ... |
 | 4 | [Csskit Lsp](https://github.com/csskit/csskit) | 346 | Refreshing CSS |
 | 5 | [Panache Language Server](https://github.com/jolars/panache) | 259 | Language server, formatter, and linter for Quarto and other Markdown flavors |
 | 6 | [Postgres Context Server](https://github.com/zed-extensions/postgres-context-server) | 209 | An extension providing a Model Context Server extension for PostgreSQL |
@@ -1598,15 +1595,15 @@ Extensions that don't fit neatly into the categories above.
 | 1 | [Civet](https://github.com/DanielXMoore/Civet) | 2.0k | A TypeScript superset that favors more types and less typing |
 | 2 | [Bugstalker Dap](https://github.com/godzie44/BugStalker) | 1.4k | Rust debugger for Linux x86-64 |
 | 3 | [Veryl](https://github.com/veryl-lang/veryl) | 1.1k | Veryl: A Modern Hardware Description Language |
-| 4 | [Rust Glancer](https://github.com/rust-glancer/rust-glancer) | 929 | Lightweight Rust LSP optimized for low memory usage |
+| 4 | [Rust Glancer](https://github.com/rust-glancer/rust-glancer) | 930 | Lightweight Rust LSP optimized for low memory usage |
 | 5 | [Syntaqlite Lsp](https://github.com/LalitMaganti/syntaqlite) | 835 | A fast parser, formatter, static analyzer, and language server for SQLite SQL. |
 | 6 | [Air](https://github.com/posit-dev/air) | 455 | R formatter and language server |
 | 7 | [Tsrx](https://github.com/tsrx-org/tsrx) | 230 | TSRX language, compilers, tooling, and editor integrations |
 | 8 | [Jarl](https://github.com/etiennebacher/jarl) | 176 | Just another R linter |
 | 9 | [Lini](https://github.com/monfa-red/lini) | 171 | One small language for every figure from plain text — diagrams, charts, sequences, mindmaps, trees, ER schemas, sch... |
 | 10 | [Compline](https://github.com/jblais493/compline) | 134 | A color palette for Deep contemplation and work |
-| 11 | [Pytest Language Server](https://github.com/bellini666/pytest-language-server) | 126 | 🔥 Pytest Language Server |
-| 12 | [Badness Language Server](https://github.com/jolars/badness) | 125 | LaTeX language server, formatter, and linter |
+| 11 | [Badness Language Server](https://github.com/jolars/badness) | 126 | LaTeX language server, formatter, and linter |
+| 12 | [Pytest Language Server](https://github.com/bellini666/pytest-language-server) | 126 | 🔥 Pytest Language Server |
 | 13 | [Rovo Lsp](https://github.com/Arthurdw/rovo) | 106 | Axum open API docs made simple |
 | 14 | [Fatou Language Server](https://github.com/jolars/fatou) | 81 | Fast and lean Julia language server, formatter, and linter |
 | 15 | [Npmx Language Server](https://github.com/npmx-dev/vscode-npmx) | 81 | A better browser for the npm registry |
@@ -1694,23 +1691,23 @@ Extensions that don't fit neatly into the categories above.
 | 97 | [Cyberpunk 2077](https://github.com/thomassimmer/cyberpunk-2077-zed-extension) | 2 | A Zed theme extension inspired by Cyberpunk 2077 (Arasaka, Biotechnica, Softsys, NCPD, Kang Tao, Militech, Delamain, ... |
 | 98 | [Dep Beacon Lsp](https://github.com/santi020k/dep-beacon) | 2 | Dependency intelligence and OSV security signals for npm manifests in VS Code and Zed. |
 | 99 | [Evolved Theme](https://github.com/evoL/evolved-theme) | 2 |  |
-| 100 | [LaTeX Snippets](https://github.com/Oneptica/Zed-LaTeX-Snippets) | 2 | LaTeX snippets for common patterns. Install alongside a LaTeX language extension for full support. |
-| 101 | [Licensr](https://github.com/DankDown10256/licensr) | 2 | Licensr is a Zed IDE extension to write licenses for your projects smoothly |
-| 102 | [Skript](https://github.com/DaisyCatTs/SkriptZed) | 2 |  |
-| 103 | [Turbo Log Snippets](https://github.com/devgauravjatt/turbo-log-snippets) | 2 | Turbo Console Log-inspired debug logging snippets for JS, TS, TSX, Python and PHP. |
-| 104 | [Unity Debugger](https://github.com/tomires/zed-unity-debugger) | 2 | Unity Debugger for Zed |
-| 105 | [Vintergata](https://github.com/webhooked/vintergata-zed) | 2 |  |
-| 106 | [Astro Snippets](https://github.com/kagulion/astro-snippets) | 1 | Modern, clean, and comprehensive snippets for Astro development in Zed IDE |
-| 107 | [Atlas Ragnarok Theme](https://github.com/AyoubTadlaoui/atlas-ragnarok) | 1 | Tech-blue thunder above, crimson fire below. A Ghostty terminal theme + storm-fire vignette shader, forged in pure bl... |
-| 108 | [Binary Preview Lsp](https://github.com/exelsior87/binary-preview) | 1 |  |
-| 109 | [Clockwork Gold Theme](https://github.com/ClockworkNet/clockwork-gold) | 1 | Clockwork Gold, a dark theme for Ghostty and Zed built on #FFCC00 |
-| 110 | [Code Translate Lsp](https://github.com/nazzeDe/code-translate) | 1 | Offline identifier translation for Zed via a native Rust language server |
-| 111 | [Cozy Gray Theme](https://github.com/marsolab/cozygray) | 1 | A warm gray theme for editors and terminals, with light and dark appearances. |
-| 112 | [Cremisi Theme](https://github.com/vari-sh/Cremisi-Theme) | 1 |  |
-| 113 | [Everforest Blurred](https://github.com/illescasDaniel/everforest-blurred-zed) | 1 | Custom version of Everforest theme for Zed |
-| 114 | [fiber Snippets](https://github.com/ayberkgezer/fiber-zed-snippets) | 1 | Fiber v2 snippets for Zed IDE. |
-| 115 | [Flask Snippets](https://github.com/ayberkgezer/flask-snippets) | 1 | Flask snippets extension Zed IDE |
-| 116 | [Flynt](https://github.com/flynt-theme/flynt-zed) | 1 | Flynt for Zed editor |
+| 100 | [Flynt](https://github.com/flynt-theme/flynt-zed) | 2 | Flynt for Zed editor |
+| 101 | [LaTeX Snippets](https://github.com/Oneptica/Zed-LaTeX-Snippets) | 2 | LaTeX snippets for common patterns. Install alongside a LaTeX language extension for full support. |
+| 102 | [Licensr](https://github.com/DankDown10256/licensr) | 2 | Licensr is a Zed IDE extension to write licenses for your projects smoothly |
+| 103 | [Skript](https://github.com/DaisyCatTs/SkriptZed) | 2 |  |
+| 104 | [Turbo Log Snippets](https://github.com/devgauravjatt/turbo-log-snippets) | 2 | Turbo Console Log-inspired debug logging snippets for JS, TS, TSX, Python and PHP. |
+| 105 | [Unity Debugger](https://github.com/tomires/zed-unity-debugger) | 2 | Unity Debugger for Zed |
+| 106 | [Vintergata](https://github.com/webhooked/vintergata-zed) | 2 |  |
+| 107 | [Astro Snippets](https://github.com/kagulion/astro-snippets) | 1 | Modern, clean, and comprehensive snippets for Astro development in Zed IDE |
+| 108 | [Atlas Ragnarok Theme](https://github.com/AyoubTadlaoui/atlas-ragnarok) | 1 | Tech-blue thunder above, crimson fire below. A Ghostty terminal theme + storm-fire vignette shader, forged in pure bl... |
+| 109 | [Binary Preview Lsp](https://github.com/exelsior87/binary-preview) | 1 |  |
+| 110 | [Clockwork Gold Theme](https://github.com/ClockworkNet/clockwork-gold) | 1 | Clockwork Gold, a dark theme for Ghostty and Zed built on #FFCC00 |
+| 111 | [Code Translate Lsp](https://github.com/nazzeDe/code-translate) | 1 | Offline identifier translation for Zed via a native Rust language server |
+| 112 | [Cozy Gray Theme](https://github.com/marsolab/cozygray) | 1 | A warm gray theme for editors and terminals, with light and dark appearances. |
+| 113 | [Cremisi Theme](https://github.com/vari-sh/Cremisi-Theme) | 1 |  |
+| 114 | [Everforest Blurred](https://github.com/illescasDaniel/everforest-blurred-zed) | 1 | Custom version of Everforest theme for Zed |
+| 115 | [fiber Snippets](https://github.com/ayberkgezer/fiber-zed-snippets) | 1 | Fiber v2 snippets for Zed IDE. |
+| 116 | [Flask Snippets](https://github.com/ayberkgezer/flask-snippets) | 1 | Flask snippets extension Zed IDE |
 | 117 | [Forest Night Ethereal](https://github.com/bashln/zed-forest-night-ethereal-theme) | 1 | Zed Theme forest-night-theme ported from omarchy-forest-night-theme from ForrestKnight |
 | 118 | [Freezed Snippets](https://github.com/OppositeDragon/freezed-snippets) | 1 | A collection of Freezed snippets for Flutter development in the Zed editor. |
 | 119 | [Gafelson Lavender](https://github.com/devmor-j/gafelson-lavender-theme) | 1 | Gafelson and Lavender blend for Zed |
@@ -1789,7 +1786,7 @@ Extensions that don't fit neatly into the categories above.
 
 This directory is automatically generated from the official [Zed extensions registry](https://github.com/zed-industries/extensions). A Go program scans every registered extension, fetches its GitHub metadata, classifies it by type, and renders this page — fully automated, no manual curation.
 
-**Data freshness:** Updated daily at ~06:00 UTC via GitHub Actions. Last update: **2026-12-30**.
+**Data freshness:** Updated daily at ~06:00 UTC via GitHub Actions. Last update: **2026-12-31**.
 
 **Scope & exclusion rules:**
 - Only *dedicated* Zed extensions are listed — repositories specifically built for Zed.
